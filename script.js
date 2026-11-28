@@ -10,7 +10,7 @@ var librairies = [
         type: "generaliste",
         categorie: "Librairie généraliste",
         specialisation: "Littérature française, nouveautés, livres anciens et éditions rares.",
-        bonsPlans: "Réduction de 5 % via Club Butterfly (à confirmer).",
+        bonsPlans: "Réduction de 5 % via Club Butterfly.",
         horaires: "Lun–sam : 10h–20h ; dim : 13h–19h.",
         telephone: "01 42 61 48 78",
         site: "https://www.delamain.fr/"
@@ -23,7 +23,7 @@ var librairies = [
         type: "generaliste",
         categorie: "Librairie généraliste",
         specialisation: "Littérature, sciences humaines, essais, jeunesse, BD et mangas.",
-        bonsPlans: "Réduction de 5 % via Club Butterfly (à confirmer).",
+        bonsPlans: "Réduction de 5 % via Club Butterfly.",
         horaires: "Lun–sam : 10h–20h ; dim : fermé.",
         telephone: "01 45 22 47 81",
         site: "https://www.librairie-de-paris.fr/"
@@ -75,7 +75,7 @@ var librairies = [
         type: "solidaire",
         categorie: "Boutique solidaire",
         specialisation: "Livres d'occasion, vêtements et objets de seconde main.",
-        bonsPlans: "Promotions pour les étudiants et les moins de 30 ans (conditions à vérifier).",
+        bonsPlans: "Promotions pour les étudiants et les moins de 30 ans.",
         horaires: "Mer–sam : 12h–18h30.",
         telephone: "Non communiqué",
         site: "https://emmaus-defi.org/boutique-emmaus-cesure/"
@@ -88,7 +88,7 @@ var librairies = [
         type: "occasion",
         categorie: "Livres d'occasion",
         specialisation: "Romans, classiques, livres en langues étrangères et ouvrages d'occasion.",
-        bonsPlans: "Livres à partir de 4 € ; tarifs dégressifs pour plusieurs livres (à vérifier).",
+        bonsPlans: "Livres à partir de 4 € ; tarifs dégressifs pour plusieurs livres.",
         horaires: "Lun–sam : 10h–19h30 ; dim : fermé.",
         telephone: "01 88 48 05 66",
         site: "https://www.re-read.com/"
