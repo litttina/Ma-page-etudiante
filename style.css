@@ -574,3 +574,62 @@ footer {
         padding: 9px 13px;
     }
 }
+
+/* QUI SOMMES-NOUS */
+
+.equipe {
+    max-width: 800px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.photo-equipe {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    margin: 0 auto 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #e8dfe0;
+}
+
+.presentation-equipe {
+    background-color: white;
+    padding: 40px;
+    border: 1px solid #eadfe1;
+    border-radius: 20px;
+    text-align: left;
+}
+
+.presentation-equipe h2 {
+    font-size: 28px;
+    font-weight: normal;
+    margin-top: 0;
+    text-align: center;
+}
+
+.presentation-equipe p {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.phrase-equipe {
+    text-align: center;
+    font-style: italic;
+    color: #813f53;
+    margin-top: 30px;
+}
+
+/* VERSION TELEPHONE */
+
+@media (max-width: 800px) {
+
+    .presentation-equipe {
+        padding: 25px;
+    }
+
+    .photo-equipe {
+        max-width: 100%;
+    }
+}
+
