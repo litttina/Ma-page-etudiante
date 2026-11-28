@@ -13,7 +13,8 @@ var librairies = [
         bonsPlans: "Réduction de 5 % via Club Butterfly.",
         horaires: "Lun–sam : 10h–20h ; dim : 13h–19h.",
         telephone: "01 42 61 48 78",
-        site: "https://www.delamain.fr/"
+        site: "https://www.delamain.fr/",
+        etoiles: 5
     },
     {
         nom: "Librairie de Paris",
@@ -26,7 +27,8 @@ var librairies = [
         bonsPlans: "Réduction de 5 % via Club Butterfly.",
         horaires: "Lun–sam : 10h–20h ; dim : fermé.",
         telephone: "01 45 22 47 81",
-        site: "https://www.librairie-de-paris.fr/"
+        site: "https://www.librairie-de-paris.fr/",
+        etoiles: 4
     },
     {
         nom: "Le Bibliovore Paris 11",
@@ -39,7 +41,8 @@ var librairies = [
         bonsPlans: "3 € le livre ou 10 € les 4.",
         horaires: "Mar et jeu : 14h30–19h30 ; mer et ven : 10h–13h et 14h30–19h30 ; sam : 10h–19h30 ; dim : 14h–18h ; lun : fermé.",
         telephone: "06 66 72 53 21",
-        site: "https://www.lebibliovore.fr/"
+        site: "https://www.lebibliovore.fr/",
+        etoiles: 5
     },
     {
         nom: "Boulinier",
@@ -52,7 +55,8 @@ var librairies = [
         bonsPlans: "Livres à partir de 0,20 €.",
         horaires: "Lun–sam : 10h–20h ; dim : 13h30–19h30.",
         telephone: "01 43 25 86 02",
-        site: "https://www.boulinier.com/"
+        site: "https://www.boulinier.com/",
+        etoiles: 5
     },
     {
         nom: "La Maison du Canal",
@@ -65,7 +69,8 @@ var librairies = [
         bonsPlans: "Prix solidaires et livres parfois gratuits.",
         horaires: "Mar–ven : 12h–19h ; sam : 10h–19h ; dim–lun : fermé.",
         telephone: "09 67 07 08 58",
-        site: "https://www.lamaisonducanal.fr/"
+        site: "https://www.lamaisonducanal.fr/",
+        etoiles: 4
     },
     {
         nom: "Emmaüs Campüs Césure",
@@ -78,7 +83,8 @@ var librairies = [
         bonsPlans: "Promotions pour les étudiants et les moins de 30 ans.",
         horaires: "Mer–sam : 12h–18h30.",
         telephone: "Non communiqué",
-        site: "https://emmaus-defi.org/boutique-emmaus-cesure/"
+        site: "https://emmaus-defi.org/boutique-emmaus-cesure/",
+        etoiles: 5
     },
     {
         nom: "Re-Read Paris Voltaire",
@@ -91,7 +97,8 @@ var librairies = [
         bonsPlans: "Livres à partir de 4 € ; tarifs dégressifs pour plusieurs livres.",
         horaires: "Lun–sam : 10h–19h30 ; dim : fermé.",
         telephone: "01 88 48 05 66",
-        site: "https://www.re-read.com/"
+        site: "https://www.re-read.com/",
+        etoiles: 3
     },
     {
         nom: "Book Off Châtelet",
@@ -104,7 +111,8 @@ var librairies = [
         bonsPlans: "Livres et mangas à petits prix, promotions selon les arrivages.",
         horaires: "Lun–ven : 11h–19h30 ; sam : 10h–19h30 ; dim : 12h–19h30.",
         telephone: "01 40 29 90 68",
-        site: "https://lingonbook.fr/pages/book-off-chatelet"
+        site: "https://lingonbook.fr/pages/book-off-chatelet",
+        etoiles: 4
     },
     {
         nom: "Bouquinerie Oxfam Daguerre",
@@ -117,7 +125,8 @@ var librairies = [
         bonsPlans: "Livres d'occasion à prix solidaires.",
         horaires: "Mar–sam : 12h–19h ; dim–lun : fermé.",
         telephone: "01 42 79 83 10",
-        site: "https://www.oxfamfrance.org/magasins/bouquinerie-oxfam-paris-daguerre/"
+        site: "https://www.oxfamfrance.org/magasins/bouquinerie-oxfam-paris-daguerre/",
+        etoiles: 5
     },
     {
         nom: "Mona Lisait Gambetta",
@@ -130,9 +139,29 @@ var librairies = [
         bonsPlans: "Livres à prix réduits et déstockage.",
         horaires: "À confirmer.",
         telephone: "09 87 52 17 04",
-        site: "https://monalisait.fr/"
+        site: "https://monalisait.fr/",
+        etoiles: 3
     }
 ];
+
+
+/* IMAGE DES ETOILES */
+
+function imageEtoiles(nombre) {
+
+    return `
+        <div class="evaluation-librairie">
+            <img
+                src="images/${nombre} etoiles.png"
+                alt="Notre sélection : ${nombre} étoiles sur 5"
+                class="etoiles-librairie"
+            >
+            <span class="evaluation-texte">
+                Notre avis : ${nombre}/5
+            </span>
+        </div>
+    `;
+}
 
 
 /* AFFICHER LES LIBRAIRIES */
@@ -156,6 +185,8 @@ function afficherLibrairies(type) {
 
             article.innerHTML = `
                 <h3>${librairie.nom}</h3>
+
+                ${imageEtoiles(librairie.etoiles)}
 
                 <span class="etiquette">
                     ${librairie.categorie}
@@ -215,7 +246,9 @@ function filtrer(type, bouton) {
         element.classList.remove('selectionne');
     });
 
-    bouton.classList.add('selectionne');
+    if (bouton) {
+        bouton.classList.add('selectionne');
+    }
 }
 
 
@@ -247,6 +280,8 @@ if (document.getElementById('carte') && typeof L !== 'undefined') {
             <div class="popup-librairie">
 
                 <h3>${librairie.nom}</h3>
+
+                ${imageEtoiles(librairie.etoiles)}
 
                 <span class="etiquette">
                     ${librairie.categorie}
@@ -299,3 +334,4 @@ if (document.getElementById('carte') && typeof L !== 'undefined') {
         });
     });
 }
+
