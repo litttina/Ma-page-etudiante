@@ -778,3 +778,58 @@ main {
     }
 }
 
+
+/* =====================================
+   ETOILES DES LIBRAIRIES
+===================================== */
+
+.etoiles-librairie {
+    display: block;
+    width: 110px;
+    max-width: 100%;
+    height: auto;
+    margin: 10px 0 15px;
+    object-fit: contain;
+}
+
+/* =====================================
+   ETOILES DES CONSEILS PRATIQUES
+===================================== */
+
+.etoiles-conseil {
+    display: block;
+    width: 115px;
+    max-width: 100%;
+    height: auto;
+    margin: 8px 0 20px;
+    object-fit: contain;
+}
+
+/* =====================================
+   COUVERTURES DES LIVRES
+===================================== */
+
+.couverture-livre {
+    display: block;
+    width: 170px;
+    max-width: 100%;
+    height: 245px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin: 0 auto 20px;
+}
+
+/* VERSION TELEPHONE */
+
+@media (max-width: 600px) {
+
+    .etoiles-librairie,
+    .etoiles-conseil {
+        width: 100px;
+    }
+
+    .couverture-livre {
+        width: 140px;
+        height: 205px;
+    }
+}
