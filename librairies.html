@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos librairies — Ma Page Étudiante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="menu" aria-label="Navigation principale">
+        <h2>Ma Page Étudiante ♡</h2>
+
+        <a href="index.html">Accueil</a>
+        <a href="librairies.html" class="actif">Nos librairies</a>
+        <a href="carte.html">Carte des librairies</a>
+        <a href="coups-de-coeur.html">Nos coups de cœur</a>
+        <a href="conseils.html">Conseils pratiques</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+    </nav>
+
+    <main>
+        <section class="section active" id="librairies">
+
+            <h2 class="titre-section">Nos librairies</h2>
+
+            <p class="sous-titre">
+                Nos bonnes adresses pour lire à petits prix à Paris.
+            </p>
+
+            <div class="filtres">
+
+                <button class="selectionne"
+                        onclick="filtrer('tous', this)">
+                    Toutes
+                </button>
+
+                <button onclick="filtrer('occasion', this)">
+                    Occasion
+                </button>
+
+                <button onclick="filtrer('solidaire', this)">
+                    Solidaires
+                </button>
+
+                <button onclick="filtrer('generaliste', this)">
+                    Généralistes
+                </button>
+
+            </div>
+
+            <div id="liste-librairies" class="grille"></div>
+
+        </section>
+
+        <footer>
+            © 2026 Ma Page Étudiante —
+            Plus de culture, moins de dépenses !
+            <p>
+                <a href="mentions-legales.html">Mentions légales</a>
+            </p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
