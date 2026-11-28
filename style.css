@@ -881,3 +881,131 @@ main {
         font-size: 11px;
     }
 }
+
+/* =====================================
+   NOS COUPS DE COEUR - COUVERTURES
+===================================== */
+
+#coups .livre {
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+
+    background-color: white;
+
+    padding: 30px;
+    margin-bottom: 30px;
+
+    border: 1px solid #eadfe1;
+    border-radius: 18px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+/* CONTENEUR DE LA COUVERTURE */
+
+.couverture-photo {
+    flex: 0 0 210px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* IMAGE DU LIVRE */
+
+.couverture-livre {
+    display: block;
+
+    width: 100%;
+    max-width: 210px;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 5px;
+
+    box-shadow: 4px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* AVIS SUR LE LIVRE */
+
+#coups .avis {
+    flex: 1;
+    min-width: 0;
+}
+
+#coups .avis h3 {
+    color: #653747;
+
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: normal;
+
+    margin: 0 0 20px;
+}
+
+#coups .avis p {
+    color: #493d42;
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 15px;
+}
+
+#coups .avis strong {
+    color: #653747;
+}
+
+/* VERSION TABLETTE */
+
+@media (max-width: 900px) {
+
+    #coups .livre {
+        gap: 25px;
+        padding: 25px;
+    }
+
+    .couverture-photo {
+        flex-basis: 170px;
+    }
+
+    .couverture-livre {
+        max-width: 170px;
+    }
+}
+
+/* VERSION TELEPHONE */
+
+@media (max-width: 600px) {
+
+    #coups .livre {
+        flex-direction: column;
+        align-items: center;
+
+        padding: 22px;
+        gap: 25px;
+    }
+
+    .couverture-photo {
+        flex: none;
+        width: 100%;
+    }
+
+    .couverture-livre {
+        max-width: 190px;
+    }
+
+    #coups .avis {
+        width: 100%;
+    }
+
+    #coups .avis h3 {
+        font-size: 21px;
+        text-align: center;
+    }
+
+    #coups .avis p {
+        font-size: 14px;
+    }
+}
