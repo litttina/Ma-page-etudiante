@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte des librairies — Ma Page Étudiante</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Bibliothèque Leaflet -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body>
+    <nav class="menu" aria-label="Navigation principale">
+        <h2>Ma Page Étudiante ♡</h2>
+
+        <a href="index.html">Accueil</a>
+        <a href="librairies.html">Nos librairies</a>
+        <a href="carte.html" class="actif">Carte des librairies</a>
+        <a href="coups-de-coeur.html">Nos coups de cœur</a>
+        <a href="conseils.html">Conseils pratiques</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+    </nav>
+
+    <main>
+        <section class="section active" id="map">
+
+            <h2 class="titre-section">Carte des librairies</h2>
+
+            <p class="sous-titre">
+                Cliquez sur les petits points pour découvrir
+                les spécialités et les bons plans de chaque librairie.
+            </p>
+
+            <div id="carte"></div>
+
+        </section>
+
+        <footer>
+            © 2026 Ma Page Étudiante —
+            Plus de culture, moins de dépenses !
+            <p>
+                <a href="mentions-legales.html">Mentions légales</a>
+            </p>
+        </footer>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
