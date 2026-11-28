@@ -323,10 +323,11 @@ main {
     font-size: 14px;
 }
 
-/* CONSEILS */
 
 
-/* CONTENEUR DES CATEGORIES */
+/* =========================================
+   CONSEILS PRATIQUES 
+========================================= */
 
 .conseils-categorie {
     max-width: 1000px;
@@ -336,13 +337,13 @@ main {
 /* TITRES DES CATEGORIES */
 
 .conseils-categorie > h2 {
-    background-color: #eaf4ff;
-    color: DodgerBlue;
+    background-color: #FFB6C1;
+    color: #A63D60;
 
     padding: 20px 28px;
     margin: 0 0 25px;
 
-    border-left: 5px solid DodgerBlue;
+    border-left: 5px solid #FFC0CB;
     border-radius: 12px;
 
     font-family: Georgia, serif;
@@ -351,52 +352,48 @@ main {
     line-height: 1.4;
 }
 
-/* MEME COULEUR POUR LES 4 CATEGORIES */
+/* COULEUR IDENTIQUE POUR LES CATEGORIES */
 
 .manger > h2,
 .sortir > h2,
 .shopping > h2,
 .sport > h2 {
-    background-color: #eaf4ff;
-    color: DodgerBlue;
+    background-color: #FFB6C1;
+    color: #A63D60;
 }
 
-/* CARTES DES BONS PLANS */
+/* CARTES DES CONSEILS */
 
 .conseil-carte {
-    background-color: #ffffff;
-
+    background-color: white;
     padding: 32px;
     margin-bottom: 22px;
 
-    border: 1px solid #e4e9ef;
+    border: 1px solid #f3d9df;
     border-radius: 16px;
 
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
-
     transition: box-shadow 0.2s ease;
 }
 
-/* EFFET AU SURVOL */
-
 .conseil-carte:hover {
-    box-shadow: 0 7px 22px rgba(30, 144, 255, 0.10);
+    box-shadow: 0 7px 22px rgba(255, 182, 193, 0.25);
 }
 
 /* TITRES DES BONS PLANS */
 
 .conseil-carte h3 {
-    color: DodgerBlue;
+    color: #A63D60;
 
     font-family: Georgia, serif;
     font-size: 22px;
     font-weight: normal;
-
     line-height: 1.4;
+
     margin: 0 0 18px;
 }
 
-/* TEXTES DES BONS PLANS */
+/* TEXTES */
 
 .conseil-carte p {
     color: #493d42;
@@ -408,46 +405,39 @@ main {
     margin: 0 0 16px;
 }
 
-/* INFORMATIONS EN GRAS */
-
 .conseil-carte strong {
     color: #653747;
     font-weight: bold;
 }
 
-/* LIENS VERS LES SITES */
+/* BOUTONS */
 
 .conseil-carte a {
     display: inline-block;
 
-    background-color: DodgerBlue;
-    color: white;
+    background-color: #FFB6C1;
+    color: #653747;
 
     padding: 12px 23px;
     margin-top: 12px;
 
-    border: 1px solid DodgerBlue;
+    border: 1px solid #FFB6C1;
     border-radius: 25px;
 
     font-family: Arial, sans-serif;
     font-size: 14px;
-    font-weight: normal;
-
     text-decoration: none;
 
-    transition: background-color 0.2s ease,
-                color 0.2s ease;
+    transition: background-color 0.2s ease;
 }
-
-/* EFFET SUR LES BOUTONS */
 
 .conseil-carte a:hover {
-    background-color: #ffffff;
-    color: DodgerBlue;
+    background-color: #FFC0CB;
+    color: #653747;
     text-decoration: none;
 }
 
-/* NOTES COMPLEMENTAIRES */
+/* NOTES */
 
 .conseil-note {
     color: #777777 !important;
@@ -455,7 +445,7 @@ main {
     font-style: italic;
 }
 
-/* AVERTISSEMENT EN BAS DE PAGE */
+/* AVERTISSEMENT */
 
 .conseils-avertissement {
     max-width: 850px;
@@ -463,11 +453,11 @@ main {
     margin: 45px auto 35px;
     padding: 20px 25px;
 
-    background-color: #eaf4ff;
-
+    background-color: #fff0f3;
     border-radius: 12px;
 
-    color: #52718d;
+    color: #8c5366;
+
     font-family: Arial, sans-serif;
     font-size: 13px;
     font-style: italic;
@@ -475,9 +465,7 @@ main {
     text-align: center;
 }
 
-/* =========================================
-   VERSION TABLETTE
-========================================= */
+/* VERSION TABLETTE */
 
 @media (max-width: 900px) {
 
@@ -499,9 +487,7 @@ main {
     }
 }
 
-/* =========================================
-   VERSION TELEPHONE
-========================================= */
+/* VERSION TELEPHONE */
 
 @media (max-width: 600px) {
 
@@ -550,6 +536,7 @@ main {
         transition: none;
     }
 }
+
 
 
 /* =====================================
