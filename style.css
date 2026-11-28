@@ -393,3 +393,184 @@ footer {
     }
 }
 
+
+/* =====================================
+   PAGE MENTIONS LEGALES
+===================================== */
+
+.mentions-legales {
+    background-color: #faf7f2;
+    color: #392c30;
+    font-family: Georgia, serif;
+}
+
+.mentions-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* EN-TETE */
+
+.mentions-header {
+    text-align: center;
+    padding: 25px 10px 50px;
+}
+
+.mentions-surtitle {
+    margin-bottom: 15px;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #987483;
+}
+
+.mentions-header h1 {
+    font-size: 55px;
+    font-weight: normal;
+    color: #653747;
+    margin: 15px 0 25px;
+}
+
+.mentions-intro {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #827177;
+}
+
+/* BOUTONS NAVIGATION */
+
+.mentions-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+.mentions-nav a {
+    display: inline-block;
+    padding: 11px 18px;
+    border: 1px solid #b78d9b;
+    border-radius: 25px;
+    color: #653747;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.mentions-nav a:hover {
+    background-color: #653747;
+    color: white;
+}
+
+/* SECTIONS */
+
+.mentions-section {
+    margin-bottom: 25px;
+    padding: 40px 45px;
+    background-color: white;
+    border: 1px solid #eadfe1;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px #e8dfe0;
+    scroll-margin-top: 30px;
+}
+
+.mentions-number {
+    display: block;
+    margin-bottom: 15px;
+    color: #987483;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.mentions-section h2 {
+    margin: 0 0 25px;
+    color: #653747;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+.mentions-section p {
+    margin: 0 0 16px;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.mentions-section p:last-child {
+    margin-bottom: 0;
+}
+
+.mentions-section a {
+    color: #813f53;
+}
+
+/* LISTE DES INFORMATIONS */
+
+.mentions-list {
+    margin-top: 30px;
+}
+
+.mentions-list div {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #eadfe1;
+}
+
+.mentions-list div:first-child {
+    border-top: 1px solid #eadfe1;
+}
+
+.mentions-list dt {
+    font-size: 15px;
+    font-weight: bold;
+    color: #653747;
+}
+
+.mentions-list dd {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* DATE */
+
+.mentions-date {
+    display: inline-block;
+    margin-top: 20px !important;
+    padding: 10px 16px;
+    background-color: #f2e5e9;
+    color: #653747;
+    border-radius: 20px;
+    font-size: 12px !important;
+}
+
+/* VERSION TELEPHONE */
+
+@media (max-width: 800px) {
+
+    .mentions-header h1 {
+        font-size: 38px;
+    }
+
+    .mentions-section {
+        padding: 25px 20px;
+    }
+
+    .mentions-section h2 {
+        font-size: 25px;
+    }
+
+    .mentions-list div {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .mentions-nav a {
+        font-size: 12px;
+        padding: 9px 13px;
+    }
+}
