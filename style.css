@@ -1049,3 +1049,441 @@ main {
         font-size: 11px;
     }
 }
+
+/* =====================================
+   GLOSSAIRE
+===================================== */
+
+.glossaire {
+    max-width: 1000px;
+    margin: 40px auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.glossaire-carte {
+    background-color: #fffaf5;
+
+    padding: 28px;
+
+    border: 1px solid #e5d2c3;
+    border-left: 5px solid #a77b60;
+    border-radius: 14px;
+
+    box-shadow: 0 4px 12px rgba(90, 55, 35, 0.05);
+}
+
+.glossaire-carte dt {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: normal;
+
+    color: #80543c;
+
+    margin-bottom: 15px;
+}
+
+.glossaire-carte dd {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+
+    color: #59473e;
+
+    margin: 0;
+}
+
+
+/* =====================================
+   BIBLIOGRAPHIE ET SITOGRAPHIE
+===================================== */
+
+.bibliographie {
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.biblio-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin-bottom: 40px;
+}
+
+.biblio-navigation a {
+    display: inline-block;
+
+    background-color: #e8d5c6;
+    color: #79513b;
+
+    padding: 12px 25px;
+
+    border-radius: 25px;
+
+    font-family: Georgia, serif;
+    text-decoration: none;
+}
+
+.biblio-navigation a:hover {
+    background-color: #d8bba7;
+}
+
+.biblio-grand-titre {
+    background-color: #a77b60;
+    color: white;
+
+    padding: 20px 25px;
+    margin: 40px 0 25px;
+
+    border-radius: 12px;
+
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.biblio-categorie {
+    background-color: #fffaf5;
+
+    border: 1px solid #e5d2c3;
+    border-radius: 14px;
+
+    padding: 28px;
+    margin-bottom: 25px;
+}
+
+.biblio-categorie h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: normal;
+
+    color: #80543c;
+
+    padding-bottom: 14px;
+    margin: 0 0 20px;
+
+    border-bottom: 1px solid #e5d2c3;
+}
+
+.biblio-categorie ul {
+    padding-left: 22px;
+    margin: 0;
+}
+
+.biblio-categorie li {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+
+    color: #59473e;
+
+    margin-bottom: 14px;
+}
+
+.biblio-categorie a {
+    color: #9a5268;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    overflow-wrap: anywhere;
+}
+
+.biblio-categorie a:hover {
+    color: #653747;
+}
+
+.biblio-introduction {
+    color: #79513b;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   PAGE CONTACT
+===================================== */
+
+.contact-carte {
+    max-width: 750px;
+
+    margin: 40px auto;
+    padding: 45px;
+
+    background-color: #fffaf5;
+
+    border: 1px solid #e5d2c3;
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 15px rgba(90, 55, 35, 0.06);
+}
+
+.contact-icone {
+    display: block;
+
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.contact-carte h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+
+    color: #80543c;
+
+    margin-bottom: 25px;
+}
+
+.contact-carte p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+
+    color: #59473e;
+
+    margin: 20px 0;
+}
+
+.contact-email {
+    display: inline-block;
+
+    background-color: #f3e4d8;
+    color: #80543c;
+
+    padding: 16px 22px;
+    border-radius: 12px;
+
+    font-size: 17px;
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.contact-email:hover {
+    background-color: #e8d5c6;
+}
+
+.contact-carte .contact-phrase {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-style: italic;
+
+    color: #80543c;
+}
+
+.contact-bouton {
+    display: inline-block;
+
+    background-color: #a77b60;
+    color: white;
+
+    padding: 14px 28px;
+    border-radius: 25px;
+
+    margin: 15px 0;
+
+    text-decoration: none;
+}
+
+.contact-bouton:hover {
+    background-color: #80543c;
+}
+
+
+/* =====================================
+   QUESTIONS FREQUENTES
+===================================== */
+
+.faq {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.faq-question {
+    background-color: #fffaf5;
+
+    border: 1px solid #e5d2c3;
+    border-radius: 12px;
+
+    margin-bottom: 18px;
+    padding: 22px 25px;
+}
+
+.faq-question summary {
+    font-family: Georgia, serif;
+    font-size: 19px;
+
+    color: #80543c;
+
+    cursor: pointer;
+}
+
+.faq-question[open] summary {
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e5d2c3;
+}
+
+.faq-question p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+
+    color: #59473e;
+
+    margin: 18px 0 5px;
+}
+
+.faq-question a,
+.faq-contact a {
+    color: #9a5268;
+    overflow-wrap: anywhere;
+}
+
+.faq-contact {
+    background-color: #f3e4d8;
+
+    border-radius: 16px;
+
+    padding: 30px;
+    margin-top: 40px;
+
+    text-align: center;
+}
+
+.faq-contact h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 25px;
+
+    color: #80543c;
+}
+
+.faq-contact p {
+    font-size: 15px;
+    line-height: 1.8;
+
+    color: #59473e;
+}
+
+
+/* =====================================
+   FOOTER COMMUN
+===================================== */
+
+.footer-site {
+    background-color: #f3e5e9;
+    color: #653747;
+
+    text-align: center;
+
+    padding: 30px 20px;
+    margin-top: 50px;
+
+    border-top: 1px solid #dec5ce;
+}
+
+.footer-liens {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+
+    border-bottom: 1px solid #dec5ce;
+}
+
+.footer-liens a {
+    color: #653747;
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+
+    text-decoration: none;
+}
+
+.footer-liens a:hover {
+    color: #a63d60;
+    text-decoration: underline;
+}
+
+.footer-copyright {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+
+    color: #653747;
+}
+
+.footer-slogan {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-style: italic;
+
+    color: #936477;
+
+    margin-top: 12px;
+}
+
+
+/* =====================================
+   VERSION TELEPHONE
+===================================== */
+
+@media (max-width: 700px) {
+
+    .glossaire {
+        grid-template-columns: 1fr;
+    }
+
+    .glossaire-carte {
+        padding: 22px;
+    }
+
+    .biblio-categorie {
+        padding: 20px;
+    }
+
+    .biblio-grand-titre {
+        font-size: 25px;
+    }
+
+    .biblio-categorie h3 {
+        font-size: 21px;
+    }
+
+    .contact-carte {
+        padding: 25px 18px;
+    }
+
+    .contact-email {
+        font-size: 14px;
+    }
+
+    .faq-question {
+        padding: 20px;
+    }
+
+    .faq-question summary {
+        font-size: 17px;
+    }
+
+    .footer-liens {
+        gap: 18px;
+    }
+
+    .footer-copyright {
+        font-size: 12px;
+    }
+}
+
