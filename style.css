@@ -196,28 +196,74 @@ main {
     border-radius: 8px;
     padding: 10px;
 }
+/* FILTRES DES LIBRAIRIES */
 
-/* FILTRES */
+/* Masquer les boutons radio */
+
+.filtre-radio {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+/* Apparence des filtres */
 
 .filtres {
     text-align: center;
     margin-bottom: 30px;
 }
 
-.filtres button {
+.filtres label {
+    display: inline-block;
     padding: 10px 15px;
     margin: 5px;
     background: white;
     border: 1px solid #d8c3cb;
     border-radius: 20px;
     color: #653747;
+    font-family: Arial, sans-serif;
+    font-size: 13.33px;
     cursor: pointer;
 }
 
-.filtres button:hover,
-.filtres button.selectionne {
+.filtres label:hover {
     background-color: #653747;
     color: white;
+}
+
+/* Couleur du filtre selectionne */
+
+#filtre-tous:checked ~ .filtres label[for="filtre-tous"],
+#filtre-occasion:checked ~ .filtres label[for="filtre-occasion"],
+#filtre-solidaire:checked ~ .filtres label[for="filtre-solidaire"],
+#filtre-generaliste:checked ~ .filtres label[for="filtre-generaliste"] {
+    background-color: #653747;
+    color: white;
+}
+
+/* Navigation au clavier */
+
+#filtre-tous:focus-visible ~ .filtres label[for="filtre-tous"],
+#filtre-occasion:focus-visible ~ .filtres label[for="filtre-occasion"],
+#filtre-solidaire:focus-visible ~ .filtres label[for="filtre-solidaire"],
+#filtre-generaliste:focus-visible ~ .filtres label[for="filtre-generaliste"] {
+    outline: 2px solid #653747;
+    outline-offset: 3px;
+}
+
+/* Afficher les librairies selon leur categorie */
+
+#filtre-occasion:checked ~ .grille .carte-librairie:not(.occasion) {
+    display: none;
+}
+
+#filtre-solidaire:checked ~ .grille .carte-librairie:not(.solidaire) {
+    display: none;
+}
+
+#filtre-generaliste:checked ~ .grille .carte-librairie:not(.generaliste) {
+    display: none;
 }
 
 /* CARTE INTERACTIVE */
