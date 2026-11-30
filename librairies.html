@@ -9,6 +9,9 @@
 </head>
 
 <body>
+
+    <!-- NAVIGATION -->
+
     <nav class="menu" aria-label="Navigation principale">
         <h2>Ma Page Étudiante ♡</h2>
 
@@ -23,6 +26,7 @@
     </nav>
 
     <main>
+
         <section class="section active" id="librairies">
 
             <h2 class="titre-section">Nos librairies</h2>
@@ -31,61 +35,591 @@
                 Nos bonnes adresses pour lire à petits prix à Paris.
             </p>
 
+            <!-- FILTRES -->
+
+            <input type="radio" name="filtre" id="filtre-tous"
+                   class="filtre-radio" checked>
+
+            <input type="radio" name="filtre" id="filtre-occasion"
+                   class="filtre-radio">
+
+            <input type="radio" name="filtre" id="filtre-solidaire"
+                   class="filtre-radio">
+
+            <input type="radio" name="filtre" id="filtre-generaliste"
+                   class="filtre-radio">
+
             <div class="filtres">
 
-                <button class="selectionne"
-                        onclick="filtrer('tous', this)">
-                    Toutes
-                </button>
+                <label for="filtre-tous">Toutes</label>
 
-                <button onclick="filtrer('occasion', this)">
-                    Occasion
-                </button>
+                <label for="filtre-occasion">Occasion</label>
 
-                <button onclick="filtrer('solidaire', this)">
-                    Solidaires
-                </button>
+                <label for="filtre-solidaire">Solidaires</label>
 
-                <button onclick="filtrer('generaliste', this)">
-                    Généralistes
-                </button>
+                <label for="filtre-generaliste">Généralistes</label>
 
             </div>
 
-            <div id="liste-librairies" class="grille"></div>
+            <!-- LISTE DES LIBRAIRIES -->
+
+            <div id="liste-librairies" class="grille">
+
+                <!-- LIBRAIRIE 1 -->
+
+                <article class="carte-librairie generaliste">
+
+                    <h3>Librairie Delamain</h3>
+
+                    <div class="evaluation-librairie">
+                        <img src="images/5%20etoiles.png"
+                             alt="5 étoiles sur 5"
+                             class="etoiles-librairie">
+                        <span class="evaluation-texte">
+                            Notre avis : 5/5
+                        </span>
+                    </div>
+
+                    <span class="etiquette">
+                        Librairie généraliste
+                    </span>
+
+                    <p>
+                        <strong>Adresse :</strong>
+                        155 Rue Saint-Honoré, 75001 Paris
+                    </p>
+
+                    <p>
+                        <strong>Spécialisation :</strong>
+                        Littérature française, nouveautés, livres anciens et éditions rares.
+                    </p>
+
+                    <p class="reduction">
+                        <strong>Bons plans :</strong>
+                        Réduction de 5 % via Club Butterfly.
+                    </p>
+
+                    <p>
+                        <strong>Horaires :</strong>
+                        Lun–sam : 10h–20h ; dim : 13h–19h.
+                    </p>
+
+                    <p>
+                        <strong>Téléphone :</strong>
+                        01 42 61 48 78
+                    </p>
+
+                    <a href="https://www.delamain.fr/"
+                       target="_blank" rel="noopener noreferrer">
+                        Site officiel
+                    </a>
+
+                </article>
+
+                <!-- LIBRAIRIE 2 -->
+
+                <article class="carte-librairie generaliste">
+
+                    <h3>Librairie de Paris</h3>
+
+                    <div class="evaluation-librairie">
+                        <img src="images/4%20etoiles.png"
+                             alt="4 étoiles sur 5"
+                             class="etoiles-librairie">
+                        <span class="evaluation-texte">
+                            Notre avis : 4/5
+                        </span>
+                    </div>
+
+                    <span class="etiquette">
+                        Librairie généraliste
+                    </span>
+
+                    <p>
+                        <strong>Adresse :</strong>
+                        7-11 Place de Clichy, 75017 Paris
+                    </p>
+
+                    <p>
+                        <strong>Spécialisation :</strong>
+                        Littérature, sciences humaines, essais, jeunesse, BD et mangas.
+                    </p>
+
+                    <p class="reduction">
+                        <strong>Bons plans :</strong>
+                        Réduction de 5 % via Club Butterfly.
+                    </p>
+
+                    <p>
+                        <strong>Horaires :</strong>
+                        Lun–sam : 10h–20h ; dim : fermé.
+                    </p>
+
+                    <p>
+                        <strong>Téléphone :</strong>
+                        01 45 22 47 81
+                    </p>
+
+                    <a href="https://www.librairie-de-paris.fr/"
+                       target="_blank" rel="noopener noreferrer">
+                        Site officiel
+                    </a>
+
+                </article>
+
+                <!-- LIBRAIRIE 3 -->
+
+                <article class="carte-librairie occasion">
+
+                    <h3>Le Bibliovore Paris 11</h3>
+
+                    <div class="evaluation-librairie">
+                        <img src="images/5%20etoiles.png"
+                             alt="5 étoiles sur 5"
+                             class="etoiles-librairie">
+                        <span class="evaluation-texte">
+                            Notre avis : 5/5
+                        </span>
+                    </div>
+
+                    <span class="etiquette">
+                        Livres d'occasion
+                    </span>
+
+                    <p>
+                        <strong>Adresse :</strong>
+                        25 Rue de Vaucouleurs, 75011 Paris
+                    </p>
+
+                    <p>
+                        <strong>Spécialisation :</strong>
+                        Romans, littérature contemporaine, classiques et livres d'occasion.
+                    </p>
+
+                    <p class="reduction">
+                        <strong>Bons plans :</strong>
+                        3 € le livre ou 10 € les 4.
+                    </p>
+
+                    <p>
+                        <strong>Horaires :</strong>
+                        Mar et jeu : 14h30–19h30 ;
+                        mer et ven : 10h–13h et 14h30–19h30 ;
+                        sam : 10h–19h30 ;
+                        dim : 14h–18h ;
+                        lun : fermé.
+                    </p>
+
+                    <p>
+                        <strong>Téléphone :</strong>
+                        06 66 72 53 21
+                    </p>
+
+                    <a href="https://www.lebibliovore.fr/"
+                       target="_blank" rel="noopener noreferrer">
+                        Site officiel
+                    </a>
+
+                </article>
+
+                <!-- LIBRAIRIE 4 -->
+
+                <article class="carte-librairie occasion">
+
+                    <h3>Boulinier</h3>
+
+                    <div class="evaluation-librairie">
+                        <img src="images/5%20etoiles.png"
+                             alt="5 étoiles sur 5"
+                             class="etoiles-librairie">
+                        <span class="evaluation-texte">
+                            Notre avis : 5/5
+                        </span>
+                    </div>
+
+                    <span class="etiquette">
+                        Livres d'occasion
+                    </span>
+
+                    <p>
+                        <strong>Adresse :</strong>
+                        18 Boulevard Saint-Michel, 75006 Paris
+                    </p>
+
+                    <p>
+                        <strong>Spécialisation :</strong>
+                        Livres d'occasion, BD, mangas, CD, DVD et vinyles.
+                    </p>
+
+                    <p class="reduction">
+                        <strong>Bons plans :</strong>
+                        Livres à partir de 0,20 €.
+                    </p>
+
+                    <p>
+                        <strong>Horaires :</strong>
+                        Lun–sam : 10h–20h ;
+                        dim : 13h30–19h30.
+                    </p>
+
+                    <p>
+                        <strong>Téléphone :</strong>
+                        01 43 25 86 02
+                    </p>
+
+                    <a href="https://www.boulinier.com/"
+                       target="_blank" rel="noopener noreferrer">
+                        Site officiel
+                    </a>
+
+                </article>
+
+                <!-- LIBRAIRIE 5 -->
+
+                <article class="carte-librairie solidaire">
+
+                    <h3>La Maison du Canal</h3>
+
+                    <div class="evaluation-librairie">
+                        <img src="images/4%20etoiles.png"
+                             alt="4 étoiles sur 5"
+                             class="etoiles-librairie">
+                        <span class="evaluation-texte">
+                            Notre avis : 4/5
+                        </span>
+                    </div>
+
+                    <span class="etiquette">
+                        Librairie solidaire
+                    </span>
+
+                    <p>
+                        <strong>Adresse :</strong>
+                        27 Rue du Château d'Eau, 75010 Paris
+                    </p>
+
+                    <p>
+                        <strong>Spécialisation :</strong>
+                        Livres d'occasion issus de dons, littérature et ouvrages variés.
+                    </p>
+
+                    <p class="reduction">
+                        <strong>Bons plans :</strong>
+                        Prix solidaires et livres parfois gratuits.
+                    </p>
+
+                    <p>
+                        <strong>Horaires :</strong>
+                        Mar–ven : 12h–19h ;
+                        sam : 10h–19h ;
+                        dim–lun : fermé.
+                    </p>
+
+                    <p>
+                        <strong>Téléphone :</strong>
+                        09 67 07 08 58
+                    </p>
+
+                    <a href="https://www.lamaisonducanal.fr/"
+                       target="_blank" rel="noopener noreferrer">
+                        Site officiel
+                    </a>
+
+                </article>
+
+                <!-- LIBRAIRIE 6 -->
+
+                <article class="carte-librairie solidaire">
+
+                    <h3>Emmaüs Campüs Césure</h3>
+
+                    <div class="evaluation-librairie">
+                        <img src="images/5%20etoiles.png"
+                             alt="5 étoiles sur 5"
+                             class="etoiles-librairie">
+                        <span class="evaluation-texte">
+                            Notre avis : 5/5
+                        </span>
+                    </div>
+
+                    <span class="etiquette">
+                        Boutique solidaire
+                    </span>
+
+                    <p>
+                        <strong>Adresse :</strong>
+                        13 Rue Santeuil, 75005 Paris
+                    </p>
+
+                    <p>
+                        <strong>Spécialisation :</strong>
+                        Livres d'occasion, vêtements et objets de seconde main.
+                    </p>
+
+                    <p class="reduction">
+                        <strong>Bons plans :</strong>
+                        Promotions pour les étudiants et les moins de 30 ans.
+                    </p>
+
+                    <p>
+                        <strong>Horaires :</strong>
+                        Mer–sam : 12h–18h30.
+                    </p>
+
+                    <p>
+                        <strong>Téléphone :</strong>
+                        Non communiqué
+                    </p>
+
+                    <a href="https://emmaus-defi.org/boutique-emmaus-cesure/"
+                       target="_blank" rel="noopener noreferrer">
+                        Site officiel
+                    </a>
+
+                </article>
+
+                <!-- LIBRAIRIE 7 -->
+
+                <article class="carte-librairie occasion">
+
+                    <h3>Re-Read Paris Voltaire</h3>
+
+                    <div class="evaluation-librairie">
+                        <img src="images/3%20etoiles.png"
+                             alt="3 étoiles sur 5"
+                             class="etoiles-librairie">
+                        <span class="evaluation-texte">
+                            Notre avis : 3/5
+                        </span>
+                    </div>
+
+                    <span class="etiquette">
+                        Livres d'occasion
+                    </span>
+
+                    <p>
+                        <strong>Adresse :</strong>
+                        119 Boulevard Voltaire, 75011 Paris
+                    </p>
+
+                    <p>
+                        <strong>Spécialisation :</strong>
+                        Romans, classiques, livres en langues étrangères et ouvrages d'occasion.
+                    </p>
+
+                    <p class="reduction">
+                        <strong>Bons plans :</strong>
+                        Livres à partir de 4 € ;
+                        tarifs dégressifs pour plusieurs livres.
+                    </p>
+
+                    <p>
+                        <strong>Horaires :</strong>
+                        Lun–sam : 10h–19h30 ;
+                        dim : fermé.
+                    </p>
+
+                    <p>
+                        <strong>Téléphone :</strong>
+                        01 88 48 05 66
+                    </p>
+
+                    <a href="https://www.re-read.com/"
+                       target="_blank" rel="noopener noreferrer">
+                        Site officiel
+                    </a>
+
+                </article>
+
+                <!-- LIBRAIRIE 8 -->
+
+                <article class="carte-librairie occasion">
+
+                    <h3>Book Off Châtelet</h3>
+
+                    <div class="evaluation-librairie">
+                        <img src="images/4%20etoiles.png"
+                             alt="4 étoiles sur 5"
+                             class="etoiles-librairie">
+                        <span class="evaluation-texte">
+                            Notre avis : 4/5
+                        </span>
+                    </div>
+
+                    <span class="etiquette">
+                        Livres et mangas d'occasion
+                    </span>
+
+                    <p>
+                        <strong>Adresse :</strong>
+                        9 Rue Saint-Martin, 75004 Paris
+                    </p>
+
+                    <p>
+                        <strong>Spécialisation :</strong>
+                        Mangas, BD, romans, livres en langues étrangères, CD et DVD.
+                    </p>
+
+                    <p class="reduction">
+                        <strong>Bons plans :</strong>
+                        Livres et mangas à petits prix, promotions selon les arrivages.
+                    </p>
+
+                    <p>
+                        <strong>Horaires :</strong>
+                        Lun–ven : 11h–19h30 ;
+                        sam : 10h–19h30 ;
+                        dim : 12h–19h30.
+                    </p>
+
+                    <p>
+                        <strong>Téléphone :</strong>
+                        01 40 29 90 68
+                    </p>
+
+                    <a href="https://lingonbook.fr/pages/book-off-chatelet"
+                       target="_blank" rel="noopener noreferrer">
+                        Site officiel
+                    </a>
+
+                </article>
+
+                <!-- LIBRAIRIE 9 -->
+
+                <article class="carte-librairie solidaire">
+
+                    <h3>Bouquinerie Oxfam Daguerre</h3>
+
+                    <div class="evaluation-librairie">
+                        <img src="images/5%20etoiles.png"
+                             alt="5 étoiles sur 5"
+                             class="etoiles-librairie">
+                        <span class="evaluation-texte">
+                            Notre avis : 5/5
+                        </span>
+                    </div>
+
+                    <span class="etiquette">
+                        Librairie solidaire
+                    </span>
+
+                    <p>
+                        <strong>Adresse :</strong>
+                        61 Rue Daguerre, 75014 Paris
+                    </p>
+
+                    <p>
+                        <strong>Spécialisation :</strong>
+                        Littérature étrangère, sciences humaines,
+                        livres d'art, jeunesse, BD et vinyles.
+                    </p>
+
+                    <p class="reduction">
+                        <strong>Bons plans :</strong>
+                        Livres d'occasion à prix solidaires.
+                    </p>
+
+                    <p>
+                        <strong>Horaires :</strong>
+                        Mar–sam : 12h–19h ;
+                        dim–lun : fermé.
+                    </p>
+
+                    <p>
+                        <strong>Téléphone :</strong>
+                        01 42 79 83 10
+                    </p>
+
+                    <a href="https://www.oxfamfrance.org/magasins/bouquinerie-oxfam-paris-daguerre/"
+                       target="_blank" rel="noopener noreferrer">
+                        Site officiel
+                    </a>
+
+                </article>
+
+                <!-- LIBRAIRIE 10 -->
+
+                <article class="carte-librairie occasion">
+
+                    <h3>Mona Lisait Gambetta</h3>
+
+                    <div class="evaluation-librairie">
+                        <img src="images/3%20etoiles.png"
+                             alt="3 étoiles sur 5"
+                             class="etoiles-librairie">
+                        <span class="evaluation-texte">
+                            Notre avis : 3/5
+                        </span>
+                    </div>
+
+                    <span class="etiquette">
+                        Livres à prix réduits
+                    </span>
+
+                    <p>
+                        <strong>Adresse :</strong>
+                        259 Rue des Pyrénées, 75020 Paris
+                    </p>
+
+                    <p>
+                        <strong>Spécialisation :</strong>
+                        Livres neufs à prix réduits, livres d'occasion,
+                        ouvrages illustrés et littérature générale.
+                    </p>
+
+                    <p class="reduction">
+                        <strong>Bons plans :</strong>
+                        Livres à prix réduits et déstockage.
+                    </p>
+
+                    <p>
+                        <strong>Horaires :</strong>
+                        À confirmer.
+                    </p>
+
+                    <p>
+                        <strong>Téléphone :</strong>
+                        09 87 52 17 04
+                    </p>
+
+                    <a href="https://monalisait.fr/"
+                       target="_blank" rel="noopener noreferrer">
+                        Site officiel
+                    </a>
+
+                </article>
+
+            </div>
 
         </section>
 
-   
-<!-- FOOTER -->
+        <!-- FOOTER -->
 
-<footer class="footer-site">
+        <footer class="footer-site">
 
-    <div class="footer-liens">
+            <div class="footer-liens">
 
-        <a href="mentions-legales.html">Mentions légales</a>
+                <a href="mentions-legales.html">Mentions légales</a>
 
-        <a href="contact.html">Contact</a>
+                <a href="contact.html">Contact</a>
 
-        <a href="faq.html">FAQ</a>
+                <a href="faq.html">FAQ</a>
 
-    </div>
+            </div>
 
-    <p class="footer-copyright">
+            <p class="footer-copyright">
+                © Mélody Vonnet et Khrystyna Semeniuk —
+                Tous droits réservés — CTM 2026
+            </p>
 
-        © Mélody Vonnet et Khrystyna Semeniuk —
-        Tous droits réservés — CTM 2026
+            <p class="footer-slogan">
+                Plus de culture, moins de dépenses !
+            </p>
 
-    </p>
+        </footer>
 
-    <p class="footer-slogan">
-
-        Plus de culture, moins de dépenses !
-
-    </p>
-</footer>
     </main>
 
-    <script src="script.js"></script>
 </body>
 </html>
+
