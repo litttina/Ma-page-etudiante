@@ -223,7 +223,6 @@ if (document.getElementById('carte') && typeof L !== 'undefined') {
                     <strong>Téléphone :</strong><br>
                     ${librairie.telephone}
                 </p>
-
                 <p>
                     <a href="${librairie.site}"
                        target="_blank"
