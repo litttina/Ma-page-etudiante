@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-FR">
 
 <head>
     <meta charset="UTF-8">
@@ -12,6 +12,8 @@
 </head>
 
 <body>
+
+    <!-- MENU PRINCIPAL -->
 
     <nav class="menu" aria-label="Navigation principale">
 
@@ -28,19 +30,33 @@
 
     </nav>
 
+
+    <!-- CONTENU PRINCIPAL -->
+
     <main>
 
         <section class="section active">
 
-            <h1 class="titre-section">Contactez-nous ♡</h1>
+            <!-- EN-TETE DE LA PAGE -->
 
-            <p class="sous-titre">
-                Une question, une suggestion ou un bon plan à partager ?
-            </p>
+            <header>
 
-            <div class="contact-carte">
+                <h1 class="titre-section">
+                    Contactez-nous ♡
+                </h1>
 
-                <span class="contact-icone">💌</span>
+                <p class="sous-titre">
+                    Une question, une suggestion ou un bon plan à partager ?
+                </p>
+
+            </header>
+
+
+            <!-- PRESENTATION DU CONTACT -->
+
+            <article class="contact-carte">
+
+                <span class="contact-icone" aria-hidden="true">💌</span>
 
                 <h2>Écrivons la suite ensemble !</h2>
 
@@ -49,6 +65,9 @@
                     à vos questions, n’hésitez pas à nous contacter
                     par e-mail à l’adresse suivante :
                 </p>
+
+
+                <!-- ADRESSE E-MAIL CLIQUABLE -->
 
                 <a class="contact-email"
                    href="mailto:mapageetudiante@gmail.com?subject=Contact%20-%20Ma%20Page%20Etudiante&amp;body=Bonjour%2C%0A%0AJe%20vous%20contacte%20au%20sujet%20de%20votre%20site.">
@@ -69,6 +88,9 @@
                     avec vous ! 📚
                 </p>
 
+
+                <!-- BOUTON D'ENVOI D'UN E-MAIL -->
+
                 <a class="contact-bouton"
                    href="mailto:mapageetudiante@gmail.com?subject=Contact%20-%20Ma%20Page%20Etudiante&amp;body=Bonjour%2C%0A%0AJe%20vous%20contacte%20au%20sujet%20de%20votre%20site.">
 
@@ -76,23 +98,31 @@
 
                 </a>
 
+
+                <!-- LIEN VERS LA FAQ -->
+
                 <p>
                     Vous pouvez également consulter notre
                     <a href="faq.html">FAQ</a>.
                 </p>
 
-            </div>
+            </article>
 
         </section>
+
 
         <!-- FOOTER -->
 
         <footer class="footer-site">
 
             <div class="footer-liens">
+
                 <a href="mentions-legales.html">Mentions légales</a>
-                <a href="contact.html">Contact</a>
+
+                <a href="contact.html" aria-current="page">Contact</a>
+
                 <a href="faq.html">FAQ</a>
+
             </div>
 
             <p>
@@ -107,10 +137,9 @@
 
             <p>
                 Contenus originaux sous licence
-                <a rel="license"
-                   href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr"
+                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr"
                    target="_blank"
-                   rel="noopener noreferrer">
+                   rel="license noopener noreferrer">
                     CC BY-NC-ND 4.0
                 </a>
             </p>
