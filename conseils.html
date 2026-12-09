@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-FR">
 
 <head>
     <meta charset="UTF-8">
@@ -13,47 +13,68 @@
 
 <body>
 
- <!-- MENU PRINCIPAL -->
+    <!-- MENU PRINCIPAL -->
 
-    <nav class="menu">
+    <nav class="menu" aria-label="Navigation principale">
+
         <h2>Ma Page Étudiante ♡</h2>
 
         <a href="index.html">Accueil</a>
         <a href="librairies.html">Nos librairies</a>
         <a href="carte.html">Carte des librairies</a>
         <a href="coups-de-coeur.html">Nos coups de cœur</a>
-        <a href="conseils.html" class="actif">Conseils pratiques</a>
+        <a href="conseils.html" class="actif" aria-current="page">Conseils pratiques</a>
         <a href="qui-sommes-nous.html">Qui sommes-nous ?</a>
         <a href="glossaire.html">Glossaire</a>
         <a href="bibliographie.html">Bibliographie</a>
+
     </nav>
+
+
+    <!-- CONTENU PRINCIPAL -->
 
     <main>
 
         <section class="section active">
 
-            <h1 class="titre-section">Conseils pratiques ♡</h1>
-            <p class="sous-titre">
-                Nos bons plans pour profiter de Paris
-                sans vider ton compte bancaire !
-            </p>
+            <!-- EN-TETE DE LA PAGE -->
 
-     <!-- MANGER -->
+            <header>
 
-            <div class="conseils-categorie manger">
+                <h1 class="titre-section">
+                    Conseils pratiques ♡
+                </h1>
+
+                <p class="sous-titre">
+                    Nos bons plans pour profiter de Paris
+                    sans vider ton compte bancaire !
+                </p>
+
+            </header>
+
+
+            <!-- MANGER -->
+
+            <section class="conseils-categorie manger">
 
                 <h2>Manger à petit prix</h2>
+
                 <article class="conseil-carte">
 
                     <h3>Le CROUS : le repas à 1 €</h3>
+
                     <div class="evaluation-conseil">
+
                         <img src="images/5%20etoiles.png"
                              alt="5 étoiles sur 5"
+                             title="Notre avis : 5/5"
+                             width="110"
                              class="etoiles-conseil">
 
                         <span class="evaluation-texte">
                             Notre avis : 5/5
                         </span>
+
                     </div>
 
                     <p>
@@ -73,18 +94,23 @@
 
                 </article>
 
+
                 <article class="conseil-carte">
 
                     <h3>Linkee : des paniers alimentaires gratuits</h3>
 
                     <div class="evaluation-conseil">
+
                         <img src="images/5%20etoiles.png"
                              alt="5 étoiles sur 5"
+                             title="Notre avis : 5/5"
+                             width="110"
                              class="etoiles-conseil">
 
                         <span class="evaluation-texte">
                             Notre avis : 5/5
                         </span>
+
                     </div>
 
                     <p>
@@ -111,18 +137,23 @@
 
                 </article>
 
+
                 <article class="conseil-carte">
 
                     <h3>Too Good To Go : des paniers surprises à prix réduits</h3>
 
                     <div class="evaluation-conseil">
+
                         <img src="images/4%20etoiles.png"
                              alt="4 étoiles sur 5"
+                             title="Notre avis : 4/5"
+                             width="110"
                              class="etoiles-conseil">
 
                         <span class="evaluation-texte">
                             Notre avis : 4/5
                         </span>
+
                     </div>
 
                     <p>
@@ -148,12 +179,12 @@
 
                 </article>
 
-            </div>
+            </section>
 
 
-    <!-- SORTIR -->
+            <!-- SORTIR -->
 
-            <div class="conseils-categorie sortir">
+            <section class="conseils-categorie sortir">
 
                 <h2>Sortir et se divertir</h2>
 
@@ -162,13 +193,17 @@
                     <h3>Pathé : le CinéPass -26</h3>
 
                     <div class="evaluation-conseil">
+
                         <img src="images/4%20etoiles.png"
                              alt="4 étoiles sur 5"
+                             title="Notre avis : 4/5"
+                             width="110"
                              class="etoiles-conseil">
 
                         <span class="evaluation-texte">
                             Notre avis : 4/5
                         </span>
+
                     </div>
 
                     <p>
@@ -194,18 +229,23 @@
 
                 </article>
 
+
                 <article class="conseil-carte">
 
                     <h3>Le Kiosque Jeunes de Paris : des sorties à prix mini</h3>
 
                     <div class="evaluation-conseil">
+
                         <img src="images/5%20etoiles.png"
                              alt="5 étoiles sur 5"
+                             title="Notre avis : 5/5"
+                             width="110"
                              class="etoiles-conseil">
 
                         <span class="evaluation-texte">
                             Notre avis : 5/5
                         </span>
+
                     </div>
 
                     <p>
@@ -231,12 +271,12 @@
 
                 </article>
 
-            </div>
+            </section>
 
 
-     <!-- SHOPPING -->
+            <!-- SHOPPING -->
 
-            <div class="conseils-categorie shopping">
+            <section class="conseils-categorie shopping">
 
                 <h2>Shopping et petits plaisirs</h2>
 
@@ -245,13 +285,17 @@
                     <h3>Promod : une réduction étudiante toute l'année</h3>
 
                     <div class="evaluation-conseil">
+
                         <img src="images/3%20etoiles.png"
                              alt="3 étoiles sur 5"
+                             title="Notre avis : 3/5"
+                             width="110"
                              class="etoiles-conseil">
 
                         <span class="evaluation-texte">
                             Notre avis : 3/5
                         </span>
+
                     </div>
 
                     <p>
@@ -275,18 +319,23 @@
 
                 </article>
 
+
                 <article class="conseil-carte">
 
                     <h3>Feuillette : une pause gourmande à prix réduit</h3>
 
                     <div class="evaluation-conseil">
+
                         <img src="images/4%20etoiles.png"
                              alt="4 étoiles sur 5"
+                             title="Notre avis : 4/5"
+                             width="110"
                              class="etoiles-conseil">
 
                         <span class="evaluation-texte">
                             Notre avis : 4/5
                         </span>
+
                     </div>
 
                     <p>
@@ -310,12 +359,12 @@
 
                 </article>
 
-            </div>
+            </section>
 
 
-     <!-- SPORT -->
+            <!-- SPORT -->
 
-            <div class="conseils-categorie sport">
+            <section class="conseils-categorie sport">
 
                 <h2>Sport et loisirs</h2>
 
@@ -324,13 +373,17 @@
                     <h3>Faire du sport gratuitement : le badminton avec Paris Sport Proximité</h3>
 
                     <div class="evaluation-conseil">
+
                         <img src="images/5%20etoiles.png"
                              alt="5 étoiles sur 5"
+                             title="Notre avis : 5/5"
+                             width="110"
                              class="etoiles-conseil">
 
                         <span class="evaluation-texte">
                             Notre avis : 5/5
                         </span>
+
                     </div>
 
                     <p>
@@ -370,18 +423,23 @@
 
                 </article>
 
+
                 <article class="conseil-carte">
 
                     <h3>Les matchs du Paris Basketball</h3>
 
                     <div class="evaluation-conseil">
+
                         <img src="images/4%20etoiles.png"
                              alt="4 étoiles sur 5"
+                             title="Notre avis : 4/5"
+                             width="110"
                              class="etoiles-conseil">
 
                         <span class="evaluation-texte">
                             Notre avis : 4/5
                         </span>
+
                     </div>
 
                     <p>
@@ -419,18 +477,23 @@
 
                 </article>
 
+
                 <article class="conseil-carte">
 
                     <h3>Les piscines municipales de Paris</h3>
 
                     <div class="evaluation-conseil">
+
                         <img src="images/5%20etoiles.png"
                              alt="5 étoiles sur 5"
+                             title="Notre avis : 5/5"
+                             width="110"
                              class="etoiles-conseil">
 
                         <span class="evaluation-texte">
                             Notre avis : 5/5
                         </span>
+
                     </div>
 
                     <p>
@@ -472,54 +535,63 @@
 
                 </article>
 
-            </div>
+            </section>
 
 
-            <p class="conseils-avertissement">
-                Les prix, horaires et conditions des offres peuvent évoluer.
-                Pense à les vérifier sur les sites officiels.
-            </p>
+            <!-- INFORMATION COMPLEMENTAIRE -->
+
+            <aside aria-label="Informations sur les conditions des offres">
+
+                <p class="conseils-avertissement">
+                    Les prix, horaires et conditions des offres peuvent évoluer.
+                    Pense à les vérifier sur les sites officiels.
+                </p>
+
+            </aside>
 
         </section>
 
 
-<!-- FOOTER -->
+        <!-- FOOTER -->
 
-<footer class="footer-site">
+        <footer class="footer-site">
 
-    <div class="footer-liens">
-        <a href="mentions-legales.html">Mentions légales</a>
-        <a href="contact.html">Contact</a>
-        <a href="faq.html">FAQ</a>
-    </div>
+            <div class="footer-liens">
 
-    <p>
-        <a href="mailto:mapageetudiante@gmail.com?subject=Contact%20-%20Ma%20Page%20Etudiante&amp;body=Bonjour%2C%0A%0AJe%20vous%20contacte%20au%20sujet%20de%20votre%20site.">
-            mapageetudiante@gmail.com
-        </a>
-    </p>
+                <a href="mentions-legales.html">Mentions légales</a>
+                <a href="contact.html">Contact</a>
+                <a href="faq.html">FAQ</a>
 
-    <p class="footer-copyright">
-        © Mélody Vonnet et Khrystyna Semeniuk — CTM 2026
-    </p>
+            </div>
 
-    <p>
-        Contenus originaux sous licence
-        <a rel="license"
-           href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr"
-           target="_blank"
-           rel="noopener noreferrer">
-            CC BY-NC-ND 4.0
-        </a>
-    </p>
+            <p>
+                <a href="mailto:mapageetudiante@gmail.com?subject=Contact%20-%20Ma%20Page%20Etudiante&amp;body=Bonjour%2C%0A%0AJe%20vous%20contacte%20au%20sujet%20de%20votre%20site.">
+                    mapageetudiante@gmail.com
+                </a>
+            </p>
 
-    <p class="footer-slogan">
-        Plus de culture, moins de dépenses !
-    </p>
+            <p class="footer-copyright">
+                © Mélody Vonnet et Khrystyna Semeniuk — CTM 2026
+            </p>
 
-</footer>
+            <p>
+                Contenus originaux sous licence
+                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr"
+                   target="_blank"
+                   rel="license noopener noreferrer">
+                    CC BY-NC-ND 4.0
+                </a>
+            </p>
+
+            <p class="footer-slogan">
+                Plus de culture, moins de dépenses !
+            </p>
+
+        </footer>
+
     </main>
 
 </body>
 </html>
+
 
