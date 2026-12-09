@@ -15,7 +15,7 @@
 
     <!-- MENU PRINCIPAL -->
 
-    <nav class="menu">
+    <nav class="menu" aria-label="Navigation principale">
 
         <h2>Ma Page Étudiante ♡</h2>
 
@@ -24,24 +24,35 @@
         <a href="carte.html">Carte des librairies</a>
         <a href="coups-de-coeur.html">Nos coups de cœur</a>
         <a href="conseils.html">Conseils pratiques</a>
-        <a href="qui-sommes-nous.html" class="actif">Qui sommes-nous ?</a>
+        <a href="qui-sommes-nous.html" class="actif" aria-current="page">Qui sommes-nous ?</a>
         <a href="glossaire.html">Glossaire</a>
         <a href="bibliographie.html">Bibliographie</a>
 
     </nav>
 
 
+    <!-- CONTENU PRINCIPAL -->
+
     <main>
 
         <article class="section active">
 
-            <h1 class="titre-section">
-                Qui sommes-nous ? ♡
-            </h1>
+            <!-- EN-TETE DE LA PAGE -->
 
-            <p class="sous-titre">
-                Les étudiantes derrière Ma Page Étudiante
-            </p>
+            <header>
+
+                <h1 class="titre-section">
+                    Qui sommes-nous ? ♡
+                </h1>
+
+                <p class="sous-titre">
+                    Les étudiantes derrière Ma Page Étudiante
+                </p>
+
+            </header>
+
+
+            <!-- PRESENTATION DE L'EQUIPE -->
 
             <div class="equipe">
 
@@ -73,9 +84,9 @@
                 </figure>
 
 
-                <!-- PRESENTATION -->
+                <!-- NOTRE HISTOIRE -->
 
-                <div class="presentation-equipe">
+                <section class="presentation-equipe">
 
                     <h2>Notre histoire</h2>
 
@@ -89,7 +100,7 @@
                         Plus de culture, moins de dépenses ! ♡
                     </p>
 
-                </div>
+                </section>
 
             </div>
 
@@ -101,9 +112,11 @@
         <footer class="footer-site">
 
             <div class="footer-liens">
+
                 <a href="mentions-legales.html">Mentions légales</a>
                 <a href="contact.html">Contact</a>
                 <a href="faq.html">FAQ</a>
+
             </div>
 
             <p>
@@ -135,3 +148,4 @@
 
 </body>
 </html>
+
