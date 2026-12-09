@@ -3533,3 +3533,59 @@ a.lien-glossaire:focus-visible {
     background-color: #f3e5e9;
     box-shadow: 0 0 0 2px #813f53;
 }
+
+/* PAGE QUI SOMMES-NOUS */
+
+.presentation-equipe {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.presentation-equipe .sous-titre {
+    color: #87737C;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.video-equipe {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    max-height: 550px;
+    margin: 30px auto;
+    border-radius: 20px;
+    background-color: #000;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.texte-equipe {
+    max-width: 850px;
+    margin: 35px auto 50px;
+    padding: 20px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.texte-equipe h2 {
+    color: #633546;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.texte-equipe p {
+    font-size: 17px;
+}
+
+.signature-equipe {
+    color: #87737C;
+    font-size: 15px;
+    margin-top: 25px;
+}
+
+.texte-equipe .slogan {
+    color: #98546C;
+    font-style: italic;
+    margin-top: 25px;
+}
+
