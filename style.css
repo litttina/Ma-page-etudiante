@@ -1677,3 +1677,27 @@ main {
         color: black;
     }
 }
+/* IMAGE DE L'EQUIPE : PICTURE ET FIGURE */
+
+.figure-equipe {
+    margin: 0;
+    min-width: 0;
+    max-width: 100%;
+    text-align: center;
+}
+
+.figure-equipe picture {
+    display: block;
+}
+
+.figure-equipe img {
+    max-width: 100%;
+    height: auto;
+}
+
+.figure-equipe figcaption {
+    margin-top: 10px;
+    font-size: 13px;
+    font-style: italic;
+    color: #827177;
+}
