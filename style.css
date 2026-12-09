@@ -3483,3 +3483,53 @@ main {
     }
 
 }
+
+/* GLOSSAIRE INTERACTIF */
+
+/* Termes cliquables dans les conseils et la FAQ */
+
+.conseil-carte a.lien-glossaire,
+.faq-question a.lien-glossaire {
+    display: inline;
+    background: transparent;
+    color: #813f53;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    font-size: inherit;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+/* Effet au survol */
+
+.conseil-carte a.lien-glossaire:hover,
+.faq-question a.lien-glossaire:hover {
+    background: transparent;
+    color: #653747;
+    text-decoration: underline;
+}
+
+/* Accessibilité : navigation au clavier */
+
+a.lien-glossaire:focus-visible {
+    outline: 2px solid #813f53;
+    outline-offset: 3px;
+}
+
+/* Mise en évidence de la définition sélectionnée */
+
+.glossaire-carte {
+    scroll-margin-top: 30px;
+    transition: background-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.glossaire-carte:target {
+    background-color: #f3e5e9;
+    box-shadow: 0 0 0 2px #813f53;
+}
