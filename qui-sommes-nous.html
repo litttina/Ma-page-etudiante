@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="fr-FR">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
@@ -8,12 +8,12 @@
 
     <title>Qui sommes-nous ? — Ma Page Étudiante</title>
 
+    <meta name="description" content="Découvrez les étudiantes et le projet Ma Page Étudiante, consacré à la culture et à la lecture accessibles aux petits budgets.">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-    <!-- MENU PRINCIPAL -->
 
     <nav class="menu" aria-label="Navigation principale">
 
@@ -24,92 +24,59 @@
         <a href="carte.html">Carte des librairies</a>
         <a href="coups-de-coeur.html">Nos coups de cœur</a>
         <a href="conseils.html">Conseils pratiques</a>
-        <a href="qui-sommes-nous.html" class="actif" aria-current="page">Qui sommes-nous ?</a>
+        <a href="qui-sommes-nous.html" class="active" aria-current="page">Qui sommes-nous ?</a>
         <a href="glossaire.html">Glossaire</a>
         <a href="bibliographie.html">Bibliographie</a>
 
     </nav>
 
-
-    <!-- CONTENU PRINCIPAL -->
-
     <main>
 
-        <article class="section active">
+        <section class="section active">
 
-            <!-- EN-TETE DE LA PAGE -->
+            <div class="presentation-equipe">
 
-            <header>
-
-                <h1 class="titre-section">
-                    Qui sommes-nous ? ♡
-                </h1>
+                <h1>Qui sommes-nous ? ♡</h1>
 
                 <p class="sous-titre">
-                    Les étudiantes derrière Ma Page Étudiante
+                    Découvrez les étudiantes derrière Ma Page Étudiante
                 </p>
 
-            </header>
+                <video class="video-equipe" controls preload="metadata">
 
+                    <source src="images/presentation.mp4" type="video/mp4">
 
-            <!-- PRESENTATION DE L'EQUIPE -->
+                    Votre navigateur ne prend pas en charge la vidéo.
 
-            <div class="equipe">
+                </video>
 
-                <!-- NOTRE PHOTO : WEBP ET JPEG -->
+                <div class="texte-equipe">
 
-                <figure class="figure-equipe">
-
-                    <picture>
-
-                        <source
-                            srcset="images/notre-equipe.webp"
-                            type="image/webp"
-                        >
-
-                        <img
-                            src="images/notre-equipe.jpg"
-                            alt="Les trois étudiantes de Ma Page Étudiante"
-                            title="Notre équipe — Ma Page Étudiante"
-                            width="1556"
-                            class="photo-equipe"
-                        >
-
-                    </picture>
-
-                    <figcaption>
-                        L'équipe de Ma Page Étudiante
-                    </figcaption>
-
-                </figure>
-
-
-                <!-- NOTRE HISTOIRE -->
-
-                <section class="presentation-equipe">
-
-                    <h2>Notre histoire</h2>
+                    <h2>Un projet étudiant, pour les étudiants</h2>
 
                     <p>
-                        Nous sommes trois étudiantes en M1 CTM, dans le cadre du projet de conception web nous avons voulu vous transmettre notre amour pour la culture en réalisant un site web qui va vous donner les meilleures adresses de librairies adaptées à vos petits budgets.
-                        + que quelques conseils pratiques pour vos sorties culturelles.
-                        Ps : nous vous souhaitons de belles découvertes :)
+                        Ma Page Étudiante est un projet réalisé par trois
+                        étudiantes en Master 1 CTM à l’Université Paris 1
+                        Panthéon-Sorbonne. Notre objectif est simple :
+                        rendre la culture et la lecture accessibles aux
+                        étudiants, même avec un petit budget.
                     </p>
 
-                    <p class="phrase-equipe">
+                    <p class="signature-equipe">
+                        Khrystyna Semeniuk, Sophia Godineau et Mélody Vonnet
+                    </p>
+
+                    <p class="slogan">
                         Plus de culture, moins de dépenses ! ♡
                     </p>
 
-                </section>
+                </div>
 
             </div>
 
-        </article>
+        </section>
 
-
-        <!-- FOOTER -->
-
-        <footer class="footer-site">
+        <footer>
 
             <div class="footer-liens">
 
@@ -119,26 +86,27 @@
 
             </div>
 
+            <hr>
+
             <p>
-                <a href="mailto:mapageetudiante@gmail.com?subject=Contact%20-%20Ma%20Page%20Etudiante&amp;body=Bonjour%2C%0A%0AJe%20vous%20contacte%20au%20sujet%20de%20votre%20site.">
+                <a href="mailto:mapageetudiante@gmail.com">
                     mapageetudiante@gmail.com
                 </a>
             </p>
 
-            <p class="footer-copyright">
+            <p>
                 © Mélody Vonnet et Khrystyna Semeniuk — CTM 2026
             </p>
 
             <p>
                 Contenus originaux sous licence
                 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr"
-                   target="_blank"
-                   rel="license noopener noreferrer">
+                   target="_blank" rel="noopener noreferrer">
                     CC BY-NC-ND 4.0
                 </a>
             </p>
 
-            <p class="footer-slogan">
+            <p class="slogan">
                 Plus de culture, moins de dépenses !
             </p>
 
@@ -147,5 +115,6 @@
     </main>
 
 </body>
+
 </html>
 
