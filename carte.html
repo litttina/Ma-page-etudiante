@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-FR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,11 +12,14 @@
           content="Découvrez notre carte interactive de dix librairies parisiennes et leurs bons plans pour les étudiants.">
 
     <!-- Feuille de style principale -->
+
     <link rel="stylesheet" href="style.css">
 
     <!-- Bibliothèque cartographique Leaflet -->
+
     <link rel="stylesheet"
           href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
 </head>
 
 <body>
@@ -44,15 +48,23 @@
 
         <section class="section active" id="map">
 
-            <h1 class="titre-section">Carte des librairies</h1>
+            <!-- EN-TETE DE LA PAGE -->
 
-            <p class="sous-titre" id="description-carte">
-                Cliquez sur les petits points pour découvrir
-                les spécialités et les bons plans de chaque librairie.
-            </p>
+            <header>
+
+                <h1 class="titre-section">
+                    Carte des librairies
+                </h1>
+
+                <p class="sous-titre" id="description-carte">
+                    Cliquez sur les petits points pour découvrir
+                    les spécialités et les bons plans de chaque librairie.
+                </p>
+
+            </header>
 
 
-            <!-- Conteneur de la carte interactive -->
+            <!-- CONTENEUR DE LA CARTE INTERACTIVE -->
 
             <div id="carte"
                  role="region"
@@ -61,21 +73,24 @@
             </div>
 
 
-            <!-- Alternative à la consultation de la carte -->
+            <!-- ALTERNATIVE A LA CONSULTATION DE LA CARTE -->
 
             <noscript>
+
                 <p>
                     La carte interactive nécessite JavaScript.
                     Vous pouvez retrouver toutes les informations
                     sur notre page
                     <a href="librairies.html">Nos librairies</a>.
                 </p>
+
             </noscript>
 
 
-            <!-- Informations sur les données cartographiques -->
+            <!-- INFORMATIONS COMPLEMENTAIRES ET SOURCES CARTOGRAPHIQUES -->
 
-            <div class="sources-carte">
+            <aside class="sources-carte"
+                   aria-label="Informations complémentaires et sources cartographiques">
 
                 <p>
                     Notre carte présente une sélection de dix librairies
@@ -98,12 +113,13 @@
                     </a>.
                 </p>
 
-            <p>Jeu de données : télécharger les informations
+                <p>
+                    Jeu de données : télécharger les informations
                     sur nos librairies au format
                     <a href="librairies.csv" download>CSV</a>
                     ou au format
-                  <a href="librairies.xlsx" download>Excel</a>.
-            </p>
+                    <a href="librairies.xlsx" download>Excel</a>.
+                </p>
 
                 <p>
                     Vous pouvez également consulter
@@ -113,7 +129,7 @@
                     sans utiliser la carte interactive.
                 </p>
 
-            </div>
+            </aside>
 
         </section>
 
@@ -158,15 +174,14 @@
     </main>
 
 
-    <!-- Bibliothèque JavaScript Leaflet -->
+    <!-- BIBLIOTHEQUE JAVASCRIPT LEAFLET -->
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 
-    <!-- Chargement des données CSV et création de la carte -->
+    <!-- CHARGEMENT DES DONNEES CSV ET CREATION DE LA CARTE -->
 
     <script src="script.js"></script>
 
 </body>
 </html>
-
