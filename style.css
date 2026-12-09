@@ -1533,3 +1533,147 @@ main {
     }
 }
 
+
+/* =====================================
+   SOURCES DE LA CARTE
+===================================== */
+
+.sources-carte {
+    margin-top: 25px;
+    padding: 20px 25px;
+
+    background-color: #fffaf5;
+
+    border: 1px solid #eadfe1;
+    border-radius: 12px;
+
+    color: #653747;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.sources-carte p {
+    margin: 8px 0;
+}
+
+.sources-carte a {
+    color: #813f53;
+    text-decoration: underline;
+}
+
+
+/* MESSAGE D'ERREUR DE LA CARTE */
+
+.erreur-carte {
+    background-color: #f7e9ed;
+    color: #653747;
+
+    padding: 15px;
+    margin-bottom: 20px;
+
+    border: 1px solid #b78d9b;
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+
+/* =====================================
+   ADAPTATION AUX ECRANS
+===================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .menu {
+        position: static;
+        width: 100%;
+        height: auto;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .menu h2 {
+        margin: 0 0 20px;
+    }
+
+    .menu a {
+        display: inline-block;
+        width: auto;
+        padding: 10px 12px;
+        margin: 4px;
+        text-align: center;
+    }
+
+    main {
+        margin-right: 0;
+        padding: 30px 5%;
+    }
+
+    #carte {
+        height: 500px;
+    }
+}
+
+
+/* VERSION TELEPHONE */
+
+@media screen and (max-width: 600px) {
+
+    .titre-section {
+        font-size: 28px;
+    }
+
+    #carte {
+        height: 400px;
+    }
+
+    .popup-librairie {
+        width: 200px;
+    }
+
+    .sources-carte {
+        padding: 15px;
+        font-size: 12px;
+    }
+
+    .grille {
+        grid-template-columns: 1fr;
+    }
+
+    .accueil h1 {
+        font-size: 38px;
+    }
+}
+
+
+/* =====================================
+   VERSION IMPRESSION
+===================================== */
+
+@media print {
+
+    .menu,
+    .footer-site,
+    #carte {
+        display: none;
+    }
+
+    main {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+    }
+
+    body {
+        background-color: white;
+        color: black;
+    }
+
+    .sources-carte {
+        background-color: white;
+        border: none;
+        color: black;
+    }
+}
