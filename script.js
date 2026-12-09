@@ -1,166 +1,74 @@
 
-/* DONNEES DES 10 LIBRAIRIES */
+/* LECTURE DU FICHIER CSV */
 
-var librairies = [
-    {
-        nom: "Librairie Delamain",
-        adresse: "155 Rue Saint-Honoré, 75001 Paris",
-        latitude: 48.8625,
-        longitude: 2.3355,
-        type: "generaliste",
-        categorie: "Librairie généraliste",
-        specialisation: "Littérature française, nouveautés, livres anciens et éditions rares.",
-        bonsPlans: "Réduction de 5 % via Club Butterfly.",
-        horaires: "Lun–sam : 10h–20h ; dim : 13h–19h.",
-        telephone: "01 42 61 48 78",
-        site: "https://www.delamain.fr/",
-        etoiles: 5
-    },
-    {
-        nom: "Librairie de Paris",
-        adresse: "7-11 Place de Clichy, 75017 Paris",
-        latitude: 48.8837,
-        longitude: 2.3276,
-        type: "generaliste",
-        categorie: "Librairie généraliste",
-        specialisation: "Littérature, sciences humaines, essais, jeunesse, BD et mangas.",
-        bonsPlans: "Réduction de 5 % via Club Butterfly.",
-        horaires: "Lun–sam : 10h–20h ; dim : fermé.",
-        telephone: "01 45 22 47 81",
-        site: "https://www.librairie-de-paris.fr/",
-        etoiles: 4
-    },
-    {
-        nom: "Le Bibliovore Paris 11",
-        adresse: "25 Rue de Vaucouleurs, 75011 Paris",
-        latitude: 48.8685,
-        longitude: 2.3785,
-        type: "occasion",
-        categorie: "Livres d'occasion",
-        specialisation: "Romans, littérature contemporaine, classiques et livres d'occasion.",
-        bonsPlans: "3 € le livre ou 10 € les 4.",
-        horaires: "Mar et jeu : 14h30–19h30 ; mer et ven : 10h–13h et 14h30–19h30 ; sam : 10h–19h30 ; dim : 14h–18h ; lun : fermé.",
-        telephone: "06 66 72 53 21",
-        site: "https://www.lebibliovore.fr/",
-        etoiles: 5
-    },
-    {
-        nom: "Boulinier",
-        adresse: "18 Boulevard Saint-Michel, 75006 Paris",
-        latitude: 48.8524,
-        longitude: 2.3435,
-        type: "occasion",
-        categorie: "Livres d'occasion",
-        specialisation: "Livres d'occasion, BD, mangas, CD, DVD et vinyles.",
-        bonsPlans: "Livres à partir de 0,20 €.",
-        horaires: "Lun–sam : 10h–20h ; dim : 13h30–19h30.",
-        telephone: "01 43 25 86 02",
-        site: "https://www.boulinier.com/",
-        etoiles: 5
-    },
-    {
-        nom: "La Maison du Canal",
-        adresse: "27 Rue du Château d'Eau, 75010 Paris",
-        latitude: 48.8719,
-        longitude: 2.3600,
-        type: "solidaire",
-        categorie: "Librairie solidaire",
-        specialisation: "Livres d'occasion issus de dons, littérature et ouvrages variés.",
-        bonsPlans: "Prix solidaires et livres parfois gratuits.",
-        horaires: "Mar–ven : 12h–19h ; sam : 10h–19h ; dim–lun : fermé.",
-        telephone: "09 67 07 08 58",
-        site: "https://www.lamaisonducanal.fr/",
-        etoiles: 4
-    },
-    {
-        nom: "Emmaüs Campüs Césure",
-        adresse: "13 Rue Santeuil, 75005 Paris",
-        latitude: 48.8394,
-        longitude: 2.3533,
-        type: "solidaire",
-        categorie: "Boutique solidaire",
-        specialisation: "Livres d'occasion, vêtements et objets de seconde main.",
-        bonsPlans: "Promotions pour les étudiants et les moins de 30 ans.",
-        horaires: "Mer–sam : 12h–18h30.",
-        telephone: "Non communiqué",
-        site: "https://emmaus-defi.org/boutique-emmaus-cesure/",
-        etoiles: 5
-    },
-    {
-        nom: "Re-Read Paris Voltaire",
-        adresse: "119 Boulevard Voltaire, 75011 Paris",
-        latitude: 48.8580,
-        longitude: 2.3800,
-        type: "occasion",
-        categorie: "Livres d'occasion",
-        specialisation: "Romans, classiques, livres en langues étrangères et ouvrages d'occasion.",
-        bonsPlans: "Livres à partir de 4 € ; tarifs dégressifs pour plusieurs livres.",
-        horaires: "Lun–sam : 10h–19h30 ; dim : fermé.",
-        telephone: "01 88 48 05 66",
-        site: "https://www.re-read.com/",
-        etoiles: 3
-    },
-    {
-        nom: "Book Off Châtelet",
-        adresse: "9 Rue Saint-Martin, 75004 Paris",
-        latitude: 48.8585,
-        longitude: 2.3486,
-        type: "occasion",
-        categorie: "Livres et mangas d'occasion",
-        specialisation: "Mangas, BD, romans, livres en langues étrangères, CD et DVD.",
-        bonsPlans: "Livres et mangas à petits prix, promotions selon les arrivages.",
-        horaires: "Lun–ven : 11h–19h30 ; sam : 10h–19h30 ; dim : 12h–19h30.",
-        telephone: "01 40 29 90 68",
-        site: "https://lingonbook.fr/pages/book-off-chatelet",
-        etoiles: 4
-    },
-    {
-        nom: "Bouquinerie Oxfam Daguerre",
-        adresse: "61 Rue Daguerre, 75014 Paris",
-        latitude: 48.8341,
-        longitude: 2.3265,
-        type: "solidaire",
-        categorie: "Librairie solidaire",
-        specialisation: "Littérature étrangère, sciences humaines, livres d'art, jeunesse, BD et vinyles.",
-        bonsPlans: "Livres d'occasion à prix solidaires.",
-        horaires: "Mar–sam : 12h–19h ; dim–lun : fermé.",
-        telephone: "01 42 79 83 10",
-        site: "https://www.oxfamfrance.org/magasins/bouquinerie-oxfam-paris-daguerre/",
-        etoiles: 5
-    },
-    {
-        nom: "Mona Lisait Gambetta",
-        adresse: "259 Rue des Pyrénées, 75020 Paris",
-        latitude: 48.8680,
-        longitude: 2.3985,
-        type: "occasion",
-        categorie: "Livres à prix réduits",
-        specialisation: "Livres neufs à prix réduits, livres d'occasion, ouvrages illustrés et littérature générale.",
-        bonsPlans: "Livres à prix réduits et déstockage.",
-        horaires: "À confirmer.",
-        telephone: "09 87 52 17 04",
-        site: "https://monalisait.fr/",
-        etoiles: 3
-    }
-];
+function lireCSV(texte) {
+
+    var lignes = texte.replace(/^\uFEFF/, '').trim().split(/\r?\n/);
+    var colonnes = lignes[0].split(',');
+
+    return lignes.slice(1).filter(function(ligne) {
+        return ligne.trim() !== '';
+    }).map(function(ligne) {
+
+        var valeurs = ligne.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/);
+        var librairie = {};
+
+        colonnes.forEach(function(colonne, index) {
+            librairie[colonne.trim()] = valeurs[index]
+                .replace(/^"|"$/g, '')
+                .replace(/""/g, '"');
+        });
+
+        librairie.latitude = Number(librairie.latitude);
+        librairie.longitude = Number(librairie.longitude);
+        librairie.etoiles = Number(librairie.etoiles);
+
+        return librairie;
+    });
+}
 
 
 /* IMAGE DES ETOILES */
 
-function imageEtoiles(nombre) {
+function imageEtoiles(librairie) {
 
-    return `
-        <div class="evaluation-librairie">
-            <img
-                src="images/${nombre} etoiles.png"
-                alt="Notre sélection : ${nombre} étoiles sur 5"
-                class="etoiles-librairie"
-            >
-            <span class="evaluation-texte">
-                Notre avis : ${nombre}/5
-            </span>
-        </div>
-    `;
+    var evaluation = document.createElement('div');
+    evaluation.className = 'evaluation-librairie';
+
+    var image = document.createElement('img');
+    image.src = 'images/' + librairie.etoiles + '%20etoiles.png';
+    image.alt = 'Notre sélection : ' + librairie.etoiles + ' étoiles sur 5';
+    image.className = 'etoiles-librairie';
+
+    var texte = document.createElement('span');
+    texte.className = 'evaluation-texte';
+    texte.textContent = 'Notre avis : ' + librairie.etoiles + '/5';
+
+    evaluation.appendChild(image);
+    evaluation.appendChild(texte);
+
+    return evaluation;
+}
+
+
+/* CREATION DES INFORMATIONS DU POPUP */
+
+function ajouterInformation(contenu, titre, valeur, classe) {
+
+    var paragraphe = document.createElement('p');
+
+    if (classe) {
+        paragraphe.className = classe;
+    }
+
+    var etiquette = document.createElement('strong');
+    etiquette.textContent = titre + ' :';
+
+    paragraphe.appendChild(etiquette);
+    paragraphe.appendChild(document.createElement('br'));
+    paragraphe.appendChild(document.createTextNode(valeur));
+
+    contenu.appendChild(paragraphe);
 }
 
 
@@ -168,14 +76,20 @@ function imageEtoiles(nombre) {
 
 if (document.getElementById('carte') && typeof L !== 'undefined') {
 
+    /* Initialisation de la carte */
+
     var carte = L.map('carte').setView([48.8566, 2.3522], 12);
 
+
+    /* Fond cartographique OpenStreetMap */
+
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '&copy; OpenStreetMap contributors',
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
         maxZoom: 19
     }).addTo(carte);
 
-    /* Petits points bordeaux */
+
+    /* Apparence des marqueurs */
 
     var iconeLibrairie = L.divIcon({
         className: '',
@@ -184,65 +98,150 @@ if (document.getElementById('carte') && typeof L !== 'undefined') {
         iconAnchor: [8, 8]
     });
 
-    /* Ajouter les 10 points */
 
-    librairies.forEach(function(librairie) {
+    /* Chargement des donnees CSV */
 
-        var contenu = `
-            <div class="popup-librairie">
+    fetch('librairies.csv')
 
-                <h3>${librairie.nom}</h3>
+        .then(function(reponse) {
 
-                ${imageEtoiles(librairie.etoiles)}
+            if (!reponse.ok) {
+                throw new Error('Impossible de charger le fichier CSV.');
+            }
 
-                <span class="etiquette">
-                    ${librairie.categorie}
-                </span>
+            return reponse.text();
+        })
 
-                <p>
-                    <strong>Adresse :</strong><br>
-                    ${librairie.adresse}
-                </p>
+        .then(function(texte) {
 
-                <p>
-                    <strong>Spécialisation :</strong><br>
-                    ${librairie.specialisation}
-                </p>
+            var librairies = lireCSV(texte);
 
-                <p class="bon-plan">
-                    <strong>Bons plans :</strong><br>
-                    ${librairie.bonsPlans}
-                </p>
 
-                <p>
-                    <strong>Horaires :</strong><br>
-                    ${librairie.horaires}
-                </p>
+            /* Creation des marqueurs */
 
-                <p>
-                    <strong>Téléphone :</strong><br>
-                    ${librairie.telephone}
-                </p>
-                <p>
-                    <a href="${librairie.site}"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Visiter le site officiel
-                    </a>
-                </p>
+            librairies.forEach(function(librairie) {
 
-            </div>
-        `;
+                /* Verification des coordonnees */
 
-        L.marker(
-            [librairie.latitude, librairie.longitude],
-            {icon: iconeLibrairie}
-        )
-        .addTo(carte)
-        .bindPopup(contenu, {
-            maxWidth: 280,
-            maxHeight: 350
+                if (!Number.isFinite(librairie.latitude) ||
+                    !Number.isFinite(librairie.longitude) ||
+                    Math.abs(librairie.latitude) > 90 ||
+                    Math.abs(librairie.longitude) > 180) {
+
+                    return;
+                }
+
+
+                /* Creation du popup */
+
+                var contenu = document.createElement('div');
+                contenu.className = 'popup-librairie';
+
+                var titre = document.createElement('h3');
+                titre.textContent = librairie.nom;
+                contenu.appendChild(titre);
+
+
+                /* Evaluation de la librairie */
+
+                if ([3, 4, 5].includes(librairie.etoiles)) {
+                    contenu.appendChild(imageEtoiles(librairie));
+                }
+
+
+                /* Categorie */
+
+                var categorie = document.createElement('span');
+                categorie.className = 'etiquette';
+                categorie.textContent = librairie.categorie;
+                contenu.appendChild(categorie);
+
+
+                /* Informations documentaires */
+
+                ajouterInformation(
+                    contenu,
+                    'Adresse',
+                    librairie.adresse
+                );
+
+                ajouterInformation(
+                    contenu,
+                    'Spécialisation',
+                    librairie.specialisation
+                );
+
+                ajouterInformation(
+                    contenu,
+                    'Bons plans',
+                    librairie.bonsPlans,
+                    'bon-plan'
+                );
+
+                ajouterInformation(
+                    contenu,
+                    'Horaires',
+                    librairie.horaires
+                );
+
+                ajouterInformation(
+                    contenu,
+                    'Téléphone',
+                    librairie.telephone
+                );
+
+
+                /* Lien vers le site officiel */
+
+                if (/^https?:\/\//i.test(librairie.site)) {
+
+                    var paragraphe = document.createElement('p');
+
+                    var lien = document.createElement('a');
+                    lien.href = librairie.site;
+                    lien.target = '_blank';
+                    lien.rel = 'noopener noreferrer';
+                    lien.textContent = 'Visiter le site officiel';
+
+                    paragraphe.appendChild(lien);
+                    contenu.appendChild(paragraphe);
+                }
+
+
+                /* Ajout du marqueur sur la carte */
+
+                L.marker(
+                    [librairie.latitude, librairie.longitude],
+                    {
+                        icon: iconeLibrairie,
+                        title: librairie.nom,
+                        alt: librairie.nom
+                    }
+                )
+                .addTo(carte)
+                .bindPopup(contenu, {
+                    maxWidth: 280,
+                    maxHeight: 350
+                });
+            });
+        })
+
+
+        /* Gestion des erreurs de chargement */
+
+        .catch(function(erreur) {
+
+            console.error(erreur);
+
+            var message = document.createElement('p');
+
+            message.className = 'erreur-carte';
+            message.setAttribute('role', 'alert');
+
+            message.textContent =
+                'Les données des librairies sont temporairement indisponibles.';
+
+            document.getElementById('carte').before(message);
         });
-    });
 }
 
