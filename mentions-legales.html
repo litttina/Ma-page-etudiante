@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-FR">
 
 <head>
     <meta charset="UTF-8">
@@ -15,7 +15,7 @@
 
     <!-- MENU PRINCIPAL -->
 
-    <nav class="menu">
+    <nav class="menu" aria-label="Navigation principale">
 
         <h2>Ma Page Étudiante ♡</h2>
 
@@ -31,11 +31,13 @@
     </nav>
 
 
+    <!-- CONTENU PRINCIPAL -->
+
     <main class="mentions-legales">
 
         <div class="mentions-container">
 
-            <!-- EN-TETE -->
+            <!-- EN-TETE DE LA PAGE -->
 
             <header class="mentions-header">
 
@@ -50,9 +52,11 @@
                     concernant notre site étudiant.
                 </p>
 
+
                 <!-- NAVIGATION INTERNE -->
 
-                <div class="mentions-nav">
+                <nav class="mentions-nav"
+                     aria-label="Sommaire des mentions légales">
 
                     <a href="#editeur">Éditeur</a>
 
@@ -64,12 +68,14 @@
 
                     <a href="#informations">Informations</a>
 
-                </div>
+                    <a href="#licence">Licence</a>
+
+                </nav>
 
             </header>
 
 
-            <!-- SECTION 1 -->
+            <!-- SECTION 1 : EDITEUR -->
 
             <section id="editeur" class="mentions-section">
 
@@ -96,13 +102,17 @@
                     </div>
 
                     <div>
-                        <dt>Responsable</dt>
-                        <dd>Khrystyna Semeniuk et Melody Vonnet</dd>
+                        <dt>Responsables</dt>
+                        <dd>Khrystyna Semeniuk et Mélody Vonnet</dd>
                     </div>
 
                     <div>
                         <dt>Contact</dt>
-                        <dd>hrystynasemenuk@gmail.com</dd>
+                        <dd>
+                            <a href="mailto:hrystynasemenuk@gmail.com">
+                                hrystynasemenuk@gmail.com
+                            </a>
+                        </dd>
                     </div>
 
                     <div>
@@ -112,7 +122,11 @@
 
                     <div>
                         <dt>Nature du projet</dt>
-                        <dd>Projet pédagogique de création d'un site web réalisé dans le cadre du Master 1 CTM à l'Université Paris 1 Panthéon Sorbonne</dd>
+                        <dd>
+                            Projet pédagogique de création d'un site web
+                            réalisé dans le cadre du Master 1 CTM
+                            à l'Université Paris 1 Panthéon-Sorbonne.
+                        </dd>
                     </div>
 
                 </dl>
@@ -120,7 +134,7 @@
             </section>
 
 
-            <!-- SECTION 2 -->
+            <!-- SECTION 2 : HEBERGEMENT -->
 
             <section id="hebergement" class="mentions-section">
 
@@ -158,7 +172,7 @@
             </section>
 
 
-            <!-- SECTION 3 -->
+            <!-- SECTION 3 : DROITS D'AUTEUR -->
 
             <section id="propriete" class="mentions-section">
 
@@ -186,7 +200,7 @@
             </section>
 
 
-            <!-- SECTION 4 -->
+            <!-- SECTION 4 : DONNEES PERSONNELLES -->
 
             <section id="donnees" class="mentions-section">
 
@@ -228,7 +242,7 @@
             </section>
 
 
-            <!-- SECTION 5 -->
+            <!-- SECTION 5 : INFORMATIONS PRATIQUES -->
 
             <section id="informations" class="mentions-section">
 
@@ -261,79 +275,90 @@
 
             </section>
 
+
+            <!-- SECTION 6 : LICENCE DE RE-EXPLOITATION -->
+
+            <section id="licence" class="mentions-section">
+
+                <span class="mentions-number">06 / LICENCE</span>
+
+                <h2>Licence de ré-exploitation</h2>
+
+                <p>
+                    Les contenus originaux de Ma Page Étudiante,
+                    réalisés par Mélody Vonnet et Khrystyna Semeniuk,
+                    sont mis à disposition sous licence Creative Commons
+                    CC BY-NC-ND 4.0 International.
+                </p>
+
+                <p>
+                    Le partage des contenus est autorisé à condition
+                    de citer les auteures, de ne pas les utiliser à
+                    des fins commerciales et de ne pas diffuser
+                    de versions modifiées.
+                </p>
+
+                <p>
+                    Les contenus provenant de tiers restent soumis
+                    à leurs propres droits et licences.
+                </p>
+
+                <p>
+                    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr"
+                       target="_blank"
+                       rel="license noopener noreferrer">
+                        Consulter la licence Creative Commons
+                    </a>
+                </p>
+
+            </section>
+
         </div>
 
 
-    <h2>Licence de ré-exploitation</h2>
+        <!-- FOOTER -->
 
-    <p>
-        Les contenus originaux de Ma Page Étudiante,
-        réalisés par Mélody Vonnet et Khrystyna Semeniuk,
-        sont mis à disposition sous licence Creative Commons
-        CC BY-NC-ND 4.0 International.
-    </p>
+        <footer class="footer-site">
 
-    <p>
-        Le partage des contenus est autorisé à condition
-        de citer les auteures, de ne pas les utiliser à
-        des fins commerciales et de ne pas diffuser
-        de versions modifiées.
-    </p>
+            <div class="footer-liens">
 
-    <p>
-        Les contenus provenant de tiers restent soumis
-        à leurs propres droits et licences.
-    </p>
+                <a href="mentions-legales.html" aria-current="page">
+                    Mentions légales
+                </a>
 
-    <p>
-        <a rel="license"
-           href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr">
-            Consulter la licence Creative Commons
-        </a>
-    </p>
+                <a href="contact.html">Contact</a>
 
-</section>
+                <a href="faq.html">FAQ</a>
 
-        <!-- PIED DE PAGE -->
+            </div>
 
+            <p>
+                <a href="mailto:mapageetudiante@gmail.com?subject=Contact%20-%20Ma%20Page%20Etudiante&amp;body=Bonjour%2C%0A%0AJe%20vous%20contacte%20au%20sujet%20de%20votre%20site.">
+                    mapageetudiante@gmail.com
+                </a>
+            </p>
 
-<!-- FOOTER -->
+            <p class="footer-copyright">
+                © Mélody Vonnet et Khrystyna Semeniuk — CTM 2026
+            </p>
 
-<footer class="footer-site">
+            <p>
+                Contenus originaux sous licence
+                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr"
+                   target="_blank"
+                   rel="license noopener noreferrer">
+                    CC BY-NC-ND 4.0
+                </a>
+            </p>
 
-    <div class="footer-liens">
-        <a href="mentions-legales.html">Mentions légales</a>
-        <a href="contact.html">Contact</a>
-        <a href="faq.html">FAQ</a>
-    </div>
+            <p class="footer-slogan">
+                Plus de culture, moins de dépenses !
+            </p>
 
-    <p>
-        <a href="mailto:mapageetudiante@gmail.com?subject=Contact%20-%20Ma%20Page%20Etudiante&amp;body=Bonjour%2C%0A%0AJe%20vous%20contacte%20au%20sujet%20de%20votre%20site.">
-            mapageetudiante@gmail.com
-        </a>
-    </p>
-
-    <p class="footer-copyright">
-        © Mélody Vonnet et Khrystyna Semeniuk — CTM 2026
-    </p>
-
-    <p>
-        Contenus originaux sous licence
-        <a rel="license"
-           href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr"
-           target="_blank"
-           rel="noopener noreferrer">
-            CC BY-NC-ND 4.0
-        </a>
-    </p>
-
-    <p class="footer-slogan">
-        Plus de culture, moins de dépenses !
-    </p>
-
-</footer>
+        </footer>
 
     </main>
 
 </body>
 </html>
+
