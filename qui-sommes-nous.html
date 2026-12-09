@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr-FR">
 
 <head>
     <meta charset="UTF-8">
@@ -24,7 +24,7 @@
         <a href="carte.html">Carte des librairies</a>
         <a href="coups-de-coeur.html">Nos coups de cœur</a>
         <a href="conseils.html">Conseils pratiques</a>
-        <a href="qui-sommes-nous.html" class="actif">  Qui sommes-nous ? </a>
+        <a href="qui-sommes-nous.html" class="actif">Qui sommes-nous ?</a>
         <a href="glossaire.html">Glossaire</a>
         <a href="bibliographie.html">Bibliographie</a>
 
@@ -33,7 +33,7 @@
 
     <main>
 
-        <section class="section active">
+        <article class="section active">
 
             <h1 class="titre-section">
                 Qui sommes-nous ? ♡
@@ -45,13 +45,33 @@
 
             <div class="equipe">
 
-                <!-- NOTRE PHOTO -->
+                <!-- NOTRE PHOTO : WEBP ET JPEG -->
 
-                <img
-                    src="images/notre-equipe.jpg"
-                    alt="L'équipe de Ma Page Étudiante"
-                    class="photo-equipe"
-                >
+                <figure class="figure-equipe">
+
+                    <picture>
+
+                        <source
+                            srcset="images/notre-equipe.webp"
+                            type="image/webp"
+                        >
+
+                        <img
+                            src="images/notre-equipe.jpg"
+                            alt="Les trois étudiantes de Ma Page Étudiante"
+                            title="Notre équipe — Ma Page Étudiante"
+                            width="1556"
+                            class="photo-equipe"
+                        >
+
+                    </picture>
+
+                    <figcaption>
+                        L'équipe de Ma Page Étudiante
+                    </figcaption>
+
+                </figure>
+
 
                 <!-- PRESENTATION -->
 
@@ -60,10 +80,9 @@
                     <h2>Notre histoire</h2>
 
                     <p>
-               Nous sommes trois étudiantes en M1 CTM, dans le cadre du projet de conception web nous avons voulu vous transmettre notre amour pour la culture en réalisant un site web qui va vous donner les meilleures adresses de librairies adaptées à vos petits budgets.
-+ que quelques conseils pratiques pour vos sorties culturelles.
-Ps : nous vous souhaitons de belles découvertes :)
-
+                        Nous sommes trois étudiantes en M1 CTM, dans le cadre du projet de conception web nous avons voulu vous transmettre notre amour pour la culture en réalisant un site web qui va vous donner les meilleures adresses de librairies adaptées à vos petits budgets.
+                        + que quelques conseils pratiques pour vos sorties culturelles.
+                        Ps : nous vous souhaitons de belles découvertes :)
                     </p>
 
                     <p class="phrase-equipe">
@@ -74,45 +93,43 @@ Ps : nous vous souhaitons de belles découvertes :)
 
             </div>
 
-        </section>
+        </article>
 
 
-<!-- FOOTER -->
+        <!-- FOOTER -->
 
-<footer class="footer-site">
+        <footer class="footer-site">
 
-    <div class="footer-liens">
-        <a href="mentions-legales.html">Mentions légales</a>
-        <a href="contact.html">Contact</a>
-        <a href="faq.html">FAQ</a>
-    </div>
+            <div class="footer-liens">
+                <a href="mentions-legales.html">Mentions légales</a>
+                <a href="contact.html">Contact</a>
+                <a href="faq.html">FAQ</a>
+            </div>
 
-    <p>
-        <a href="mailto:mapageetudiante@gmail.com?subject=Contact%20-%20Ma%20Page%20Etudiante&amp;body=Bonjour%2C%0A%0AJe%20vous%20contacte%20au%20sujet%20de%20votre%20site.">
-            mapageetudiante@gmail.com
-        </a>
-    </p>
+            <p>
+                <a href="mailto:mapageetudiante@gmail.com?subject=Contact%20-%20Ma%20Page%20Etudiante&amp;body=Bonjour%2C%0A%0AJe%20vous%20contacte%20au%20sujet%20de%20votre%20site.">
+                    mapageetudiante@gmail.com
+                </a>
+            </p>
 
-    <p class="footer-copyright">
-        © Mélody Vonnet et Khrystyna Semeniuk — CTM 2026
-    </p>
+            <p class="footer-copyright">
+                © Mélody Vonnet et Khrystyna Semeniuk — CTM 2026
+            </p>
 
-    <p>
-        Contenus originaux sous licence
-        <a rel="license"
-           href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr"
-           target="_blank"
-           rel="noopener noreferrer">
-            CC BY-NC-ND 4.0
-        </a>
-    </p>
+            <p>
+                Contenus originaux sous licence
+                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr"
+                   target="_blank"
+                   rel="license noopener noreferrer">
+                    CC BY-NC-ND 4.0
+                </a>
+            </p>
 
-    <p class="footer-slogan">
-        Plus de culture, moins de dépenses !
-    </p>
+            <p class="footer-slogan">
+                Plus de culture, moins de dépenses !
+            </p>
 
-</footer>
-
+        </footer>
 
     </main>
 
