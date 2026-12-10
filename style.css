@@ -1,7 +1,5 @@
 
-/* =========================================
-   1. STYLE GENERAL
-========================================= */
+/* 1. STYLE GENERAL */
 
 * {
     box-sizing: border-box;
@@ -65,9 +63,7 @@ main {
 }
 
 
-/* =========================================
-   2. MENU PRINCIPAL
-========================================= */
+/*  2. MENU PRINCIPAL */
 
 .menu {
     position: fixed;
@@ -113,9 +109,7 @@ main {
 }
 
 
-/* =========================================
-   3. PAGE D'ACCUEIL
-========================================= */
+/*   3. PAGE D'ACCUEIL */
 
 .accueil {
     text-align: center;
@@ -192,9 +186,7 @@ main {
 }
 
 
-/* =========================================
-   4. NOS LIBRAIRIES
-========================================= */
+/*  4. NOS LIBRAIRIES */
 
 .grille {
     display: grid;
@@ -334,9 +326,7 @@ main {
 }
 
 
-/* =========================================
-   5. CARTE INTERACTIVE
-========================================= */
+/* 5. CARTE INTERACTIVE */
 
 #carte {
     width: 100%;
@@ -423,9 +413,7 @@ main {
 }
 
 
-/* =========================================
-   6. NOS COUPS DE COEUR
-========================================= */
+/*   6. NOS COUPS DE COEUR */
 
 .livre {
     display: flex;
@@ -543,9 +531,7 @@ main {
 }
 
 
-/* =========================================
-   7. CONSEILS PRATIQUES
-========================================= */
+/*    7. CONSEILS PRATIQUES */
 
 .conseils-categorie {
     max-width: 1000px;
@@ -654,9 +640,7 @@ main {
 }
 
 
-/* =========================================
-   8. QUI SOMMES-NOUS ?
-========================================= */
+/*    8. QUI SOMMES-NOUS ? */
 
 .equipe {
     max-width: 800px;
@@ -771,9 +755,7 @@ main {
 }
 
 
-/* =========================================
-   9. GLOSSAIRE
-========================================= */
+/*   9. GLOSSAIRE */
 
 .glossaire {
     max-width: 1000px;
@@ -850,9 +832,7 @@ a.lien-glossaire:focus-visible {
 }
 
 
-/* =========================================
-   10. BIBLIOGRAPHIE ET SITOGRAPHIE
-========================================= */
+/*   10. BIBLIOGRAPHIE ET SITOGRAPHIE */
 
 .bibliographie {
     max-width: 1000px;
@@ -942,9 +922,7 @@ a.lien-glossaire:focus-visible {
 }
 
 
-/* =========================================
-   11. MENTIONS LEGALES
-========================================= */
+/*   11. MENTIONS LEGALES */
 
 .mentions-legales {
     background-color: #faf7f2;
@@ -1093,9 +1071,7 @@ a.lien-glossaire:focus-visible {
 }
 
 
-/* =========================================
-   12. CONTACT
-========================================= */
+/*    12. CONTACT */
 
 .contact-carte {
     max-width: 750px;
@@ -1168,9 +1144,7 @@ a.lien-glossaire:focus-visible {
 }
 
 
-/* =========================================
-   13. QUESTIONS FREQUENTES
-========================================= */
+/*    13. QUESTIONS FREQUENTES */
 
 .faq {
     max-width: 900px;
@@ -1233,9 +1207,7 @@ a.lien-glossaire:focus-visible {
 }
 
 
-/* =========================================
-   14. PIED DE PAGE COMMUN
-========================================= */
+/*   14. PIED DE PAGE COMMUN */
 
 .footer-site,
 main > footer {
@@ -1285,9 +1257,7 @@ main > footer {
 }
 
 
-/* =========================================
-   15. ADAPTATION AUX ECRANS
-========================================= */
+/*   15. ADAPTATION AUX ECRANS */
 
 /* Tablettes et petits ordinateurs */
 
@@ -1322,7 +1292,6 @@ main > footer {
         height: 500px;
     }
 }
-
 
 /* Tablettes */
 
@@ -1442,7 +1411,6 @@ main > footer {
         font-size: 12px;
     }
 }
-
 
 /* Téléphones */
 
@@ -1586,10 +1554,7 @@ main > footer {
     }
 }
 
-
-/* =========================================
-   16. ACCESSIBILITE
-========================================= */
+/*   16. ACCESSIBILITE */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -1606,9 +1571,7 @@ main > footer {
 }
 
 
-/* =========================================
-   17. VERSION IMPRESSION
-========================================= */
+/*  17. VERSION IMPRESSION */
 
 @media print {
 
