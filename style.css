@@ -530,6 +530,20 @@ main {
     color: #653747;
 }
 
+/* Citations littéraires */
+
+#coups blockquote {
+    margin: 25px 0;
+    padding: 18px 25px;
+    background-color: #fffaf5;
+    border-left: 4px solid #813f53;
+    border-radius: 10px;
+    color: #653747;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.8;
+}
 
 /*    7. CONSEILS PRATIQUES */
 
